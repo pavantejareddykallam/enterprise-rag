@@ -1,0 +1,107 @@
+from pathlib import Path
+import json
+import os
+
+import faiss
+import numpy as np
+from dotenv import load_dotenv
+from openai import OpenAI
+
+
+PROJECT_ROOT = Path(__file__).resolve().parents[3]
+
+ENV_PATH = PROJECT_ROOT / ".env"
+INDEX_PATH = PROJECT_ROOT / "data" / "vector_store" / "sec_filings.index"
+METADATA_PATH = PROJECT_ROOT / "data" / "embeddings" / "embedding_metadata.json"
+CHUNKS_DIR = PROJECT_ROOT / "data" / "processed" / "chunks"
+
+load_dotenv(dotenv_path=ENV_PATH)
+
+api_key = os.getenv("OPENAI_API_KEY")
+
+if not api_key:
+    raise RuntimeError(f"OPENAI_API_KEY not found. Checked: {ENV_PATH}")
+
+client = OpenAI(api_key=api_key)
+
+EMBEDDING_MODEL = "text-embedding-3-small"
+CHAT_MODEL = "gpt-4o-mini"
+
+
+def get_embedding(text: str):
+    response = client.embeddings.create(
+        model=EMBEDDING_MODEL,
+        input=text,
+    )
+
+    return np.array([response.data[0].embedding], dtype="float32")
+
+
+def retrieve_chunks(query: str, top_k: int = 5, ticker_filter: str | None = None):
+    index = faiss.read_index(str(INDEX_PATH))
+    metadata = json.loads(METADATA_PATH.read_text(encoding="utf-8"))
+
+    query_embedding = get_embedding(query)
+
+    search_k = 50 if ticker_filter else top_k
+    distances, indices = index.search(query_embedding, search_k)
+
+    results = []
+
+    for distance, idx in zip(distances[0], indices[0]):
+        item = metadata[idx]
+
+        if ticker_filter:
+            source_file = item["source_file"].upper()
+            if not source_file.startswith(ticker_filter.upper()):
+                continue
+
+        chunk_path = CHUNKS_DIR / item["chunk_file"]
+        chunk_text = chunk_path.read_text(encoding="utf-8", errors="ignore")
+
+        results.append({
+            "distance": float(distance),
+            "source_file": item["source_file"],
+            "chunk_id": item["chunk_id"],
+            "text": chunk_text,
+        })
+
+        if len(results) >= top_k:
+            break
+
+    return results
+
+
+def generate_answer(query: str, chunks: list[dict]):
+    context = "\n\n---\n\n".join(
+        f"Source: {chunk['source_file']} | Chunk: {chunk['chunk_id']}\n{chunk['text']}"
+        for chunk in chunks
+    )
+
+    prompt = f"""
+Answer the user's question using only the context below.
+If the answer is not in the context, say you do not know.
+
+Question:
+{query}
+
+Context:
+{context}
+"""
+
+    response = client.chat.completions.create(
+        model=CHAT_MODEL,
+        messages=[
+            {
+                "role": "system",
+                "content": "You answer questions about SEC filings using retrieved context.",
+            },
+            {
+                "role": "user",
+                "content": prompt,
+            },
+        ],
+        temperature=0,
+    )
+
+    return response.choices[0].message.content
