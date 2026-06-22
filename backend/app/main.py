@@ -33,7 +33,7 @@ def root():
 def ask_question(request: AskRequest):
     chunks = retrieve_chunks(
         query=request.question,
-        top_k=5,
+        top_k=10,
         ticker_filter=request.ticker,
     )
 

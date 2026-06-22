@@ -1,0 +1,22 @@
+[
+  {
+    "question": "What risks did Apple mention about suppliers?",
+    "ticker": "AAPL"
+  },
+  {
+    "question": "What cybersecurity risks did Apple identify?",
+    "ticker": "AAPL"
+  },
+  {
+    "question": "What risks did Microsoft mention about cloud services?",
+    "ticker": "MSFT"
+  },
+  {
+    "question": "What AI-related risks did Meta discuss?",
+    "ticker": "META"
+  },
+  {
+    "question": "What supply chain risks did NVIDIA mention?",
+    "ticker": "NVDA"
+  }
+]

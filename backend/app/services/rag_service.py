@@ -43,7 +43,7 @@ def retrieve_chunks(query: str, top_k: int = 5, ticker_filter: str | None = None
 
     query_embedding = get_embedding(query)
 
-    search_k = 50 if ticker_filter else top_k
+    search_k = 200 if ticker_filter else 50
     distances, indices = index.search(query_embedding, search_k)
 
     results = []
@@ -71,6 +71,56 @@ def retrieve_chunks(query: str, top_k: int = 5, ticker_filter: str | None = None
 
     return results
 
+def retrieve_chunks_hybrid(
+    query: str,
+    top_k: int = 5,
+    ticker_filter: str | None = None
+):
+    index = faiss.read_index(str(INDEX_PATH))
+    metadata = json.loads(METADATA_PATH.read_text(encoding="utf-8"))
+
+    query_embedding = get_embedding(query)
+
+    distances, indices = index.search(query_embedding, 50)
+
+    query_words = {
+        word.lower().strip(".,?!;:")
+        for word in query.split()
+        if len(word) > 3
+    }
+
+    results = []
+
+    for distance, idx in zip(distances[0], indices[0]):
+        item = metadata[idx]
+
+        if ticker_filter:
+            if not item["source_file"].upper().startswith(ticker_filter.upper()):
+                continue
+
+        chunk_path = CHUNKS_DIR / item["chunk_file"]
+        chunk_text = chunk_path.read_text(encoding="utf-8", errors="ignore")
+        text_lower = chunk_text.lower()
+
+        keyword_hits = sum(
+            1 for word in query_words
+            if word in text_lower
+        )
+
+        hybrid_score = float(distance) - (0.05 * keyword_hits)
+
+        results.append({
+            "distance": float(distance),
+            "hybrid_score": hybrid_score,
+            "keyword_hits": keyword_hits,
+            "source_file": item["source_file"],
+            "chunk_id": item["chunk_id"],
+            "text": chunk_text,
+        })
+
+    results.sort(key=lambda x: x["hybrid_score"])
+
+    return results[:top_k]
 
 def generate_answer(query: str, chunks: list[dict]):
     context = "\n\n---\n\n".join(
