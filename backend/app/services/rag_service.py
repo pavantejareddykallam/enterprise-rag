@@ -36,12 +36,45 @@ def get_embedding(text: str):
 
     return np.array([response.data[0].embedding], dtype="float32")
 
+def expand_query(query: str) -> str:
+    query_lower = query.lower()
+
+    expansion_terms = []
+
+    if "customer concentration" in query_lower:
+        expansion_terms.extend([
+            "large customers",
+            "significant customers",
+            "customer represented",
+            "customers accounted",
+            "revenue concentrated",
+            "concentration of revenue",
+            "direct customers",
+            "indirect customers",
+            "loss of large customers",
+        ])
+
+    if "supply chain" in query_lower or "suppliers" in query_lower:
+        expansion_terms.extend([
+            "suppliers",
+            "supply shortages",
+            "manufacturing partners",
+            "component suppliers",
+            "alternative source",
+            "capacity constraints",
+        ])
+
+    if not expansion_terms:
+        return query
+
+    return query + " " + " ".join(expansion_terms)
 
 def retrieve_chunks(query: str, top_k: int = 5, ticker_filter: str | None = None):
     index = faiss.read_index(str(INDEX_PATH))
     metadata = json.loads(METADATA_PATH.read_text(encoding="utf-8"))
 
-    query_embedding = get_embedding(query)
+    expanded_query = expand_query(query)
+    query_embedding = get_embedding(expanded_query)
 
     search_k = 200 if ticker_filter else 50
     distances, indices = index.search(query_embedding, search_k)
@@ -74,53 +107,42 @@ def retrieve_chunks(query: str, top_k: int = 5, ticker_filter: str | None = None
 def retrieve_chunks_hybrid(
     query: str,
     top_k: int = 5,
-    ticker_filter: str | None = None
+    ticker_filter: str | None = None,
+    search_k: int = 50,
 ):
-    index = faiss.read_index(str(INDEX_PATH))
-    metadata = json.loads(METADATA_PATH.read_text(encoding="utf-8"))
-
-    query_embedding = get_embedding(query)
-
-    distances, indices = index.search(query_embedding, 50)
+    vector_results = retrieve_chunks(
+        query=query,
+        top_k=search_k,
+        ticker_filter=ticker_filter,
+    )
 
     query_words = {
-        word.lower().strip(".,?!;:")
+        word.lower().strip(".,?!;:()[]{}\"'")
         for word in query.split()
         if len(word) > 3
     }
 
-    results = []
+    reranked_results = []
 
-    for distance, idx in zip(distances[0], indices[0]):
-        item = metadata[idx]
-
-        if ticker_filter:
-            if not item["source_file"].upper().startswith(ticker_filter.upper()):
-                continue
-
-        chunk_path = CHUNKS_DIR / item["chunk_file"]
-        chunk_text = chunk_path.read_text(encoding="utf-8", errors="ignore")
-        text_lower = chunk_text.lower()
+    for chunk in vector_results:
+        text_lower = chunk["text"].lower()
 
         keyword_hits = sum(
-            1 for word in query_words
+            1
+            for word in query_words
             if word in text_lower
         )
 
-        hybrid_score = float(distance) - (0.05 * keyword_hits)
+        hybrid_score = chunk["distance"] - (0.08 * keyword_hits)
 
-        results.append({
-            "distance": float(distance),
-            "hybrid_score": hybrid_score,
-            "keyword_hits": keyword_hits,
-            "source_file": item["source_file"],
-            "chunk_id": item["chunk_id"],
-            "text": chunk_text,
-        })
+        chunk["keyword_hits"] = keyword_hits
+        chunk["hybrid_score"] = hybrid_score
 
-    results.sort(key=lambda x: x["hybrid_score"])
+        reranked_results.append(chunk)
 
-    return results[:top_k]
+    reranked_results.sort(key=lambda x: x["hybrid_score"])
+
+    return reranked_results[:top_k]
 
 def generate_answer(query: str, chunks: list[dict]):
     context = "\n\n---\n\n".join(
