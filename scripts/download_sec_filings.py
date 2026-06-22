@@ -13,7 +13,7 @@ TICKERS = [
 ]
 
 FILING_TYPE = "10-K"
-
+NUM_FILINGS_PER_COMPANY = 3
 OUTPUT_DIR = Path("data/raw/sec_filings")
 OUTPUT_DIR.mkdir(parents=True, exist_ok=True)
 
@@ -39,25 +39,29 @@ def find_cik_for_ticker(ticker, company_data):
     raise ValueError(f"Could not find CIK for ticker: {ticker}")
 
 
-def get_latest_filing(cik, filing_type):
+def get_recent_filings(cik, filing_type, limit=3):
     url = f"https://data.sec.gov/submissions/CIK{cik}.json"
 
     response = requests.get(url, headers=HEADERS)
     response.raise_for_status()
 
     data = response.json()
-
     recent_filings = data["filings"]["recent"]
+
+    filings = []
 
     for i, form in enumerate(recent_filings["form"]):
         if form == filing_type:
-            return {
+            filings.append({
                 "accession_number": recent_filings["accessionNumber"][i],
                 "primary_document": recent_filings["primaryDocument"][i],
                 "filing_date": recent_filings["filingDate"][i],
-            }
+            })
 
-    raise ValueError(f"No {filing_type} filing found for CIK {cik}")
+        if len(filings) >= limit:
+            break
+
+    return filings
 
 
 def download_filing(ticker, cik, filing):
@@ -91,15 +95,19 @@ def main():
 
             cik = find_cik_for_ticker(ticker, company_data)
 
-            filing = get_latest_filing(cik, FILING_TYPE)
+            filings = get_recent_filings(
+                cik=cik,
+                filing_type=FILING_TYPE,
+                limit=NUM_FILINGS_PER_COMPANY
+            )
 
-            download_filing(ticker, cik, filing)
+            for filing in filings:
+                download_filing(ticker, cik, filing)
 
         except Exception as e:
             print(f"✗ Error processing {ticker}: {e}")
 
     print("\nDownload complete.")
-
 
 if __name__ == "__main__":
     main()

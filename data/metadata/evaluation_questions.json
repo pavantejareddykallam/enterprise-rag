@@ -1,34 +1,131 @@
 [
   {
     "question": "What risks did Apple mention about suppliers?",
-    "ticker": "AAPL"
+    "ticker": "AAPL",
+    "expected_keywords": ["supplier", "shortage", "alternative", "price"]
   },
   {
     "question": "What cybersecurity risks did Apple identify?",
-    "ticker": "AAPL"
+    "ticker": "AAPL",
+    "expected_keywords": ["confidential", "unauthorized", "security", "data"]
   },
   {
     "question": "What risks did Apple mention regarding tariffs?",
-    "ticker": "AAPL"
+    "ticker": "AAPL",
+    "expected_keywords": ["tariff", "trade", "import", "cost"]
   },
   {
-    "question": "What AI-related risks did Meta discuss?",
-    "ticker": "META"
+    "question": "What risks did Apple mention regarding competition?",
+    "ticker": "AAPL",
+    "expected_keywords": ["competition", "competitors", "pricing", "market"]
   },
   {
-    "question": "What risks did Meta mention regarding regulation?",
-    "ticker": "META"
+    "question": "What risks did Apple mention regarding intellectual property?",
+    "ticker": "AAPL",
+    "expected_keywords": ["intellectual", "property", "patent", "license"]
   },
+
   {
     "question": "What risks did Microsoft mention about cloud services?",
-    "ticker": "MSFT"
+    "ticker": "MSFT",
+    "expected_keywords": ["cloud", "infrastructure", "fraud", "operational"]
   },
   {
     "question": "What cybersecurity risks did Microsoft discuss?",
-    "ticker": "MSFT"
+    "ticker": "MSFT",
+    "expected_keywords": ["cyber", "security", "threat", "vulnerabilities"]
   },
   {
+    "question": "What risks did Microsoft mention regarding artificial intelligence?",
+    "ticker": "MSFT",
+    "expected_keywords": ["artificial intelligence", "AI", "responsible", "regulation"]
+  },
+  {
+    "question": "What risks did Microsoft mention regarding regulation?",
+    "ticker": "MSFT",
+    "expected_keywords": ["regulation", "government", "compliance", "legal"]
+  },
+  {
+    "question": "What risks did Microsoft mention regarding data security?",
+    "ticker": "MSFT",
+    "expected_keywords": ["data", "security", "privacy", "breach"]
+  },
+
+  {
+    "question": "What AI-related risks did Meta discuss?",
+    "ticker": "META",
+    "expected_keywords": ["artificial intelligence", "AI", "initiatives", "financial"]
+  },
+  {
+    "question": "What risks did Meta mention regarding regulation?",
+    "ticker": "META",
+    "expected_keywords": ["regulation", "government", "compliance", "legal"]
+  },
+  {
+    "question": "What risks did Meta mention regarding privacy?",
+    "ticker": "META",
+    "expected_keywords": ["privacy", "data", "users", "regulatory"]
+  },
+  {
+    "question": "What risks did Meta mention regarding content moderation?",
+    "ticker": "META",
+    "expected_keywords": ["content", "moderation", "harmful", "enforcement"]
+  },
+  {
+    "question": "What risks did Meta mention regarding advertisers?",
+    "ticker": "META",
+    "expected_keywords": ["advertisers", "advertising", "revenue", "targeting"]
+  },
+
+  {
     "question": "What supply chain risks did NVIDIA mention?",
-    "ticker": "NVDA"
+    "ticker": "NVDA",
+    "expected_keywords": ["supply", "suppliers", "manufacturing", "constraints"]
+  },
+  {
+    "question": "What risks did NVIDIA mention regarding manufacturing capacity?",
+    "ticker": "NVDA",
+    "expected_keywords": ["manufacturing", "capacity", "foundry", "supply"]
+  },
+  {
+    "question": "What risks did NVIDIA mention regarding export controls?",
+    "ticker": "NVDA",
+    "expected_keywords": ["export", "controls", "government", "restrictions"]
+  },
+  {
+    "question": "What risks did NVIDIA mention regarding competition?",
+    "ticker": "NVDA",
+    "expected_keywords": ["competition", "competitors", "market", "products"]
+  },
+  {
+    "question": "What risks did NVIDIA mention regarding customer concentration?",
+    "ticker": "NVDA",
+    "expected_keywords": ["customer", "concentration", "revenue", "demand"]
+  },
+
+  {
+    "question": "What risks did Amazon mention regarding fulfillment operations?",
+    "ticker": "AMZN",
+    "expected_keywords": ["fulfillment", "operations", "logistics", "costs"]
+  },
+  {
+    "question": "What risks did Amazon mention regarding competition?",
+    "ticker": "AMZN",
+    "expected_keywords": ["competition", "competitors", "pricing", "customers"]
+  },
+  {
+    "question": "What cybersecurity risks did Amazon discuss?",
+    "ticker": "AMZN",
+    "expected_keywords": ["security", "cyber", "data", "breach"]
+  },
+  {
+    "question": "What risks did Amazon mention regarding regulation?",
+    "ticker": "AMZN",
+    "expected_keywords": ["regulation", "legal", "government", "compliance"]
+  },
+  {
+    "question": "What risks did Amazon mention regarding third-party sellers?",
+    "ticker": "AMZN",
+    "expected_keywords": ["third-party", "sellers", "marketplace", "services"]
   }
 ]
