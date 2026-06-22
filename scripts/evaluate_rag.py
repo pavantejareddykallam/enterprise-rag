@@ -48,6 +48,9 @@ def main():
         results.append({
             "question": question,
             "ticker": ticker,
+            "answer_failed": (
+                "i do not know" in answer.lower()
+            ),
             "retrieval_time_seconds": retrieval_time,
             "num_sources": len(sources),
             "answer": answer,
@@ -61,6 +64,19 @@ def main():
 
     print(f"Saved evaluation results to {OUTPUT_PATH}")
 
+    failed = sum(
+        1
+        for result in results
+        if result["answer_failed"]
+    )
+
+    passed = len(results) - failed
+
+    print()
+    print("=" * 60)
+    print(f"Passed: {passed}")
+    print(f"Failed: {failed}")
+    print(f"Accuracy: {passed / len(results):.1%}")
 
 if __name__ == "__main__":
     main()

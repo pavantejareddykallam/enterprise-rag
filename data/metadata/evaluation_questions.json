@@ -8,12 +8,24 @@
     "ticker": "AAPL"
   },
   {
-    "question": "What risks did Microsoft mention about cloud services?",
-    "ticker": "MSFT"
+    "question": "What risks did Apple mention regarding tariffs?",
+    "ticker": "AAPL"
   },
   {
     "question": "What AI-related risks did Meta discuss?",
     "ticker": "META"
+  },
+  {
+    "question": "What risks did Meta mention regarding regulation?",
+    "ticker": "META"
+  },
+  {
+    "question": "What risks did Microsoft mention about cloud services?",
+    "ticker": "MSFT"
+  },
+  {
+    "question": "What cybersecurity risks did Microsoft discuss?",
+    "ticker": "MSFT"
   },
   {
     "question": "What supply chain risks did NVIDIA mention?",
