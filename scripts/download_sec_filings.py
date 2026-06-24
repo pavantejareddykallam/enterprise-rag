@@ -7,9 +7,14 @@ USER_AGENT = "enterprise-rag-learning-project pavantejareddy2003@gmail.com"
 TICKERS = [
     "AAPL",
     "MSFT",
+    "META",
     "NVDA",
     "AMZN",
-    "META"
+    "GOOGL",
+    "TSLA",
+    "NFLX",
+    "CRM",
+    "ORCL",
 ]
 
 FILING_TYPE = "10-K"

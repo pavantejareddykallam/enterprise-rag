@@ -63,7 +63,18 @@ def expand_query(query: str) -> str:
             "alternative source",
             "capacity constraints",
         ])
-
+    if "competition" in query_lower or "competitors" in query_lower or "compete" in query_lower:
+        expansion_terms.extend([
+            "intensely competitive",
+            "competitors",
+            "compete",
+            "competitive factors",
+            "market share",
+            "price performance",
+            "technological advances",
+            "product performance",
+            "pricing pressure",
+    ])
     if not expansion_terms:
         return query
 
@@ -167,6 +178,105 @@ Context:
             {
                 "role": "system",
                 "content": "You answer questions about SEC filings using retrieved context.",
+            },
+            {
+                "role": "user",
+                "content": prompt,
+            },
+        ],
+        temperature=0,
+    )
+
+    return response.choices[0].message.content
+
+def retrieve_chunks_for_multiple_tickers(
+    query: str,
+    tickers: list[str],
+    top_k_per_ticker: int = 5,
+):
+    all_results = []
+
+    for ticker in tickers:
+        chunks = retrieve_chunks(
+            query=query,
+            top_k=top_k_per_ticker,
+            ticker_filter=ticker,
+        )
+
+        all_results.extend(chunks)
+
+    return all_results
+
+def generate_comparison_answer(query: str, chunks: list[dict]):
+    context = "\n\n---\n\n".join(
+        f"Company/File: {chunk['source_file']} | Chunk: {chunk['chunk_id']}\n{chunk['text']}"
+        for chunk in chunks
+    )
+
+    prompt = f"""
+You are a financial document assistant.
+
+The user is asking a comparison question across multiple companies or filings.
+
+Use only the context below.
+Compare the companies clearly.
+If one company has no relevant context, say that clearly.
+Do not invent information.
+
+Question:
+{query}
+
+Context:
+{context}
+"""
+
+    response = client.chat.completions.create(
+        model=CHAT_MODEL,
+        messages=[
+            {
+                "role": "system",
+                "content": "You compare SEC filing information across companies using retrieved context.",
+            },
+            {
+                "role": "user",
+                "content": prompt,
+            },
+        ],
+        temperature=0,
+    )
+
+    return response.choices[0].message.content
+
+def generate_trend_answer(query: str, chunks: list[dict]):
+    context = "\n\n---\n\n".join(
+        f"File: {chunk['source_file']} | Chunk: {chunk['chunk_id']}\n{chunk['text']}"
+        for chunk in chunks
+    )
+
+    prompt = f"""
+You are a financial document assistant.
+
+The user is asking a trend or change-over-time question across multiple filings.
+
+Use only the context below.
+Compare the evidence by filing year when possible.
+If the context contains relevant evidence but does not support a clear change, say that the filings discuss similar themes rather than inventing a trend.
+Do not say "I do not know" if relevant evidence is present.
+Do not invent information outside the context.
+
+Question:
+{query}
+
+Context:
+{context}
+"""
+
+    response = client.chat.completions.create(
+        model=CHAT_MODEL,
+        messages=[
+            {
+                "role": "system",
+                "content": "You compare SEC filing information across years using retrieved context.",
             },
             {
                 "role": "user",

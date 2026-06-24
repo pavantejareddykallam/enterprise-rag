@@ -127,5 +127,259 @@
     "question": "What risks did Amazon mention regarding third-party sellers?",
     "ticker": "AMZN",
     "expected_keywords": ["third-party", "sellers", "marketplace", "services"]
-  }
+  },
+  {
+    "question": "What products does Apple identify as major revenue drivers?",
+    "ticker": "AAPL",
+    "expected_keywords": ["iphone", "products", "services", "revenue"]
+  },
+  {
+    "question": "What services does Apple provide?",
+    "ticker": "AAPL",
+    "expected_keywords": ["services", "icloud", "applecare", "subscriptions"]
+  },
+  {
+    "question": "How does Apple describe its distribution strategy?",
+    "ticker": "AAPL",
+    "expected_keywords": ["retail", "distribution", "customers", "sales"]
+  },
+  {
+    "question": "What role do research and development activities play at Apple?",
+    "ticker": "AAPL",
+    "expected_keywords": ["research", "development", "innovation", "products"]
+  },
+  {
+    "question": "How does Apple describe competition in its markets?",
+    "ticker": "AAPL",
+    "expected_keywords": ["competition", "competitors", "products", "services"]
+  },
+
+  {
+    "question": "What are Microsoft's main business segments?",
+    "ticker": "MSFT",
+    "expected_keywords": ["productivity", "cloud", "computing", "segment"]
+  },
+  {
+    "question": "How does Microsoft describe Azure?",
+    "ticker": "MSFT",
+    "expected_keywords": ["azure", "cloud", "services", "customers"]
+  },
+  {
+    "question": "What role does artificial intelligence play in Microsoft's strategy?",
+    "ticker": "MSFT",
+    "expected_keywords": ["artificial intelligence", "AI", "products", "innovation"]
+  },
+  {
+    "question": "How does Microsoft generate revenue from cloud services?",
+    "ticker": "MSFT",
+    "expected_keywords": ["cloud", "revenue", "customers", "services"]
+  },
+  {
+    "question": "How does Microsoft describe competition?",
+    "ticker": "MSFT",
+    "expected_keywords": ["competition", "competitors", "products", "services"]
+  },
+
+  {
+    "question": "What are Meta's primary sources of revenue?",
+    "ticker": "META",
+    "expected_keywords": ["advertising", "revenue", "advertisers", "business"]
+  },
+  {
+    "question": "How does Meta describe its AI investments?",
+    "ticker": "META",
+    "expected_keywords": ["AI", "artificial intelligence", "investment", "technology"]
+  },
+  {
+    "question": "What products and services does Meta offer?",
+    "ticker": "META",
+    "expected_keywords": ["facebook", "instagram", "products", "services"]
+  },
+  {
+    "question": "How does Meta describe competition?",
+    "ticker": "META",
+    "expected_keywords": ["competition", "competitors", "advertising", "users"]
+  },
+  {
+    "question": "What role do advertisers play in Meta's business model?",
+    "ticker": "META",
+    "expected_keywords": ["advertisers", "advertising", "revenue", "business"]
+  },
+
+  {
+    "question": "What are NVIDIA's primary business segments?",
+    "ticker": "NVDA",
+    "expected_keywords": ["compute", "networking", "graphics", "segment"]
+  },
+  {
+    "question": "How does NVIDIA describe demand for AI infrastructure?",
+    "ticker": "NVDA",
+    "expected_keywords": ["AI", "infrastructure", "demand", "datacenter"]
+  },
+  {
+    "question": "What role do GPUs play in NVIDIA's business?",
+    "ticker": "NVDA",
+    "expected_keywords": ["gpu", "graphics", "computing", "products"]
+  },
+  {
+    "question": "How does NVIDIA describe competition?",
+    "ticker": "NVDA",
+    "expected_keywords": ["competition", "competitors", "products", "market"]
+  },
+  {
+    "question": "What industries does NVIDIA serve?",
+    "ticker": "NVDA",
+    "expected_keywords": ["AI", "datacenter", "automotive", "robotics"]
+  },
+
+  {
+    "question": "What are Amazon's primary business segments?",
+    "ticker": "AMZN",
+    "expected_keywords": ["north america", "international", "aws", "segment"]
+  },
+  {
+    "question": "How does Amazon describe AWS?",
+    "ticker": "AMZN",
+    "expected_keywords": ["aws", "cloud", "services", "customers"]
+  },
+  {
+    "question": "What role do third-party sellers play in Amazon's business?",
+    "ticker": "AMZN",
+    "expected_keywords": ["third-party", "sellers", "marketplace", "services"]
+  },
+  {
+    "question": "How does Amazon generate revenue?",
+    "ticker": "AMZN",
+    "expected_keywords": ["revenue", "sales", "services", "customers"]
+  },
+  {
+    "question": "How does Amazon describe competition?",
+    "ticker": "AMZN",
+    "expected_keywords": ["competition", "competitors", "customers", "pricing"]
+  },
+  {
+  "question": "What risks did Google mention regarding competition?",
+  "ticker": "GOOGL",
+  "expected_keywords": ["competition", "competitors", "advertising", "users"]
+},
+{
+  "question": "What risks did Google mention regarding artificial intelligence?",
+  "ticker": "GOOGL",
+  "expected_keywords": ["AI", "artificial intelligence", "technology", "innovation"]
+},
+{
+  "question": "How does Google generate revenue?",
+  "ticker": "GOOGL",
+  "expected_keywords": ["advertising", "revenue", "google services", "customers"]
+},
+{
+  "question": "What products and services does Google offer?",
+  "ticker": "GOOGL",
+  "expected_keywords": ["search", "youtube", "cloud", "services"]
+},
+{
+  "question": "How does Google describe competition?",
+  "ticker": "GOOGL",
+  "expected_keywords": ["competition", "competitors", "products", "services"]
+},
+{
+  "question": "What supply chain risks did Tesla mention?",
+  "ticker": "TSLA",
+  "expected_keywords": ["supply", "suppliers", "materials", "manufacturing"]
+},
+{
+  "question": "What risks did Tesla mention regarding competition?",
+  "ticker": "TSLA",
+  "expected_keywords": ["competition", "competitors", "vehicles", "market"]
+},
+{
+  "question": "How does Tesla generate revenue?",
+  "ticker": "TSLA",
+  "expected_keywords": ["vehicles", "revenue", "energy", "services"]
+},
+{
+  "question": "What products does Tesla offer?",
+  "ticker": "TSLA",
+  "expected_keywords": ["vehicles", "energy", "storage", "products"]
+},
+{
+  "question": "What risks did Tesla mention regarding manufacturing?",
+  "ticker": "TSLA",
+  "expected_keywords": ["manufacturing", "production", "capacity", "facilities"]
+},
+{
+  "question": "What risks did Netflix mention regarding competition?",
+  "ticker": "NFLX",
+  "expected_keywords": ["competition", "competitors", "streaming", "subscribers"]
+},
+{
+  "question": "How does Netflix generate revenue?",
+  "ticker": "NFLX",
+  "expected_keywords": ["subscriptions", "revenue", "members", "streaming"]
+},
+{
+  "question": "What products and services does Netflix provide?",
+  "ticker": "NFLX",
+  "expected_keywords": ["streaming", "content", "members", "entertainment"]
+},
+{
+  "question": "What risks did Netflix mention regarding content acquisition?",
+  "ticker": "NFLX",
+  "expected_keywords": ["content", "licensing", "acquisition", "costs"]
+},
+{
+  "question": "How does Netflix describe competition?",
+  "ticker": "NFLX",
+  "expected_keywords": ["competition", "competitors", "content", "streaming"]
+},
+{
+  "question": "What are Salesforce's primary business offerings?",
+  "ticker": "CRM",
+  "expected_keywords": ["salesforce", "cloud", "customers", "platform"]
+},
+{
+  "question": "What risks did Salesforce mention regarding competition?",
+  "ticker": "CRM",
+  "expected_keywords": ["competition", "competitors", "services", "market"]
+},
+{
+  "question": "How does Salesforce generate revenue?",
+  "ticker": "CRM",
+  "expected_keywords": ["subscription", "revenue", "customers", "services"]
+},
+{
+  "question": "What role does artificial intelligence play in Salesforce's strategy?",
+  "ticker": "CRM",
+  "expected_keywords": ["AI", "artificial intelligence", "platform", "customers"]
+},
+{
+  "question": "What cybersecurity risks did Salesforce discuss?",
+  "ticker": "CRM",
+  "expected_keywords": ["security", "cyber", "data", "privacy"]
+},
+{
+  "question": "What are Oracle's primary business segments?",
+  "ticker": "ORCL",
+  "expected_keywords": ["cloud", "software", "services", "segment"]
+},
+{
+  "question": "How does Oracle generate revenue?",
+  "ticker": "ORCL",
+  "expected_keywords": ["revenue", "cloud", "software", "services"]
+},
+{
+  "question": "What risks did Oracle mention regarding competition?",
+  "ticker": "ORCL",
+  "expected_keywords": ["competition", "competitors", "services", "market"]
+},
+{
+  "question": "How does Oracle describe its cloud business?",
+  "ticker": "ORCL",
+  "expected_keywords": ["cloud", "infrastructure", "services", "customers"]
+},
+{
+  "question": "What cybersecurity risks did Oracle discuss?",
+  "ticker": "ORCL",
+  "expected_keywords": ["security", "cyber", "data", "privacy"]
+}
 ]

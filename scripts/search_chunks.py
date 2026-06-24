@@ -3,16 +3,14 @@ from pathlib import Path
 CHUNKS_DIR = Path("data/processed/chunks")
 
 search_terms = [
-    "customer concentration",
-    "major customer",
-    "large customer",
-    "customer accounted",
-    "customers accounted",
-    "customer represented",
-    "customers represented",
-    "concentration of revenue",
-    "revenue concentration",
-    "significant customer",
+    "competition",
+        "competitors",
+        "competitive",
+        "compete",
+        "markets are competitive",
+        "competitive factors",
+        "pricing pressure",
+        "market share",
 ]
 
 for file in CHUNKS_DIR.glob("NVDA*.txt"):

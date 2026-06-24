@@ -1,1301 +1,505 @@
 [
   {
-    "question": "What risks did Apple mention about suppliers?",
-    "ticker": "AAPL",
+    "question": "Compare AI-related risks discussed by Microsoft, Meta, and NVIDIA.",
+    "ticker": null,
     "expected_keywords": [
-      "supplier",
-      "shortage",
-      "alternative",
-      "price"
-    ],
-    "matched_keywords": [
-      "supplier",
-      "shortage",
-      "alternative",
-      "price"
-    ],
-    "keyword_score": 1.0,
-    "answer_failed": false,
-    "retrieval_time_seconds": 3.049651861190796,
-    "num_sources": 5,
-    "answer": "Apple mentioned several risks related to suppliers, including:\n\n1. The potential inability to extend or renew supply agreements on similar terms, or at all.\n2. Challenges in obtaining sufficient quantities of components in a timely manner or identifying alternative sources.\n3. The risk of component suppliers failing, consolidating within the industry, or focusing on common components rather than customized ones, which could limit Apple's ability to obtain necessary components.\n4. Significant risks of supply shortages and price increases that could adversely affect Apple's business, results of operations, financial condition, and stock price.\n5. Reliance on single-source outsourcing partners, which can negatively impact costs or supply if these partners fail to perform.\n6. Disruptions in manufacturing or logistics due to various factors, including natural disasters, political issues, or international trade disputes.\n7. The potential for diminished control over production and distribution due to outsourcing, which could affect product quality or quantity.\n8. Violations of the supplier code of conduct that can adversely affect the company's reputation and financial condition.",
-    "sources": [
-      {
-        "source_file": "AAPL_10-K_2025-10-31.txt",
-        "chunk_id": "AAPL_10-K_2025-10-31_chunk_0037",
-        "distance": 0.5364091396331787,
-        "text_preview": " exist until the suppliers\u2019 yields have matured or their manufacturing capacities have increased. The Company may not be able to extend or renew agreements for the supply of components on similar terms, or at all, and may not be successful in obtaining sufficient quantities from its suppliers in a timely manner, or in identifying and obtaining sufficient quantities from an alternative source. In addition, component suppliers may fail, be subject to consolidation within a particular industry, or "
-      },
-      {
-        "source_file": "AAPL_10-K_2023-11-03.txt",
-        "chunk_id": "AAPL_10-K_2023-11-03_chunk_0033",
-        "distance": 0.5939524173736572,
-        "text_preview": "ime to time and can materially adversely affect the Company\u2019s business, reputation, results of operations and financial condition.\nApple Inc. | 2023 Form 10-K | 7\nThe Company relies on single-source outsourcing partners in the U.S., Asia and Europe to supply and manufacture many components, and on outsourcing partners primarily located in Asia, for final assembly of substantially all of the Company\u2019s hardware products. Any failure of these partners to perform can have a negative impact on the Co"
-      },
-      {
-        "source_file": "AAPL_10-K_2023-11-03.txt",
-        "chunk_id": "AAPL_10-K_2023-11-03_chunk_0032",
-        "distance": 0.6179311871528625,
-        "text_preview": " a significant concentration of this manufacturing is currently performed by a small number of outsourcing partners, often in single locations. Changes or additions to the Company\u2019s supply chain require considerable time and resources and involve significant risks and uncertainties. The Company has also outsourced much of its transportation and logistics management. While these arrangements can lower operating costs, they also reduce the Company\u2019s direct control over production and distribution."
-      },
-      {
-        "source_file": "AAPL_10-K_2024-11-01.txt",
-        "chunk_id": "AAPL_10-K_2024-11-01_chunk_0139",
-        "distance": 0.6236571073532104,
-        "text_preview": "26\n2,440\n2027\n1,156\n2028\n3,121\n2029\n633\nThereafter\n670\nTotal\n$\n11,226\nApple Inc. | 2024 Form 10-K | 45\nContingencies\nThe Company is subject to various legal proceedings and claims that have arisen in the ordinary course of business and that have not been fully resolved. The outcome of litigation is inherently uncertain. In the opinion of management, there was not at least a reasonable possibility the Company may have incurred a material loss, or a material loss greater than a recorded accrual, c"
-      },
-      {
-        "source_file": "AAPL_10-K_2025-10-31.txt",
-        "chunk_id": "AAPL_10-K_2025-10-31_chunk_0143",
-        "distance": 0.6557551622390747,
-        "text_preview": "e from only one source. When a component or product uses new technologies, initial capacity constraints may exist until the suppliers\u2019 yields have matured or their manufacturing capacities have increased. The Company has entered into agreements for the supply of many components; however, the Company may not be able to extend or renew agreements for the supply of components on similar terms, or at all, and may not be successful in obtaining sufficient quantities from its suppliers or in a timely "
-      }
-    ]
-  },
-  {
-    "question": "What cybersecurity risks did Apple identify?",
-    "ticker": "AAPL",
-    "expected_keywords": [
-      "confidential",
-      "unauthorized",
-      "security",
-      "data"
-    ],
-    "matched_keywords": [
-      "confidential",
-      "unauthorized",
-      "security"
-    ],
-    "keyword_score": 0.75,
-    "answer_failed": false,
-    "retrieval_time_seconds": 0.3002293109893799,
-    "num_sources": 5,
-    "answer": "Apple identified several cybersecurity risks, including:\n\n1. The increasing frequency and sophistication of attacks, which are expected to continue accelerating globally.\n2. The use of tools and techniques by attackers designed to circumvent controls, avoid detection, and remove or obfuscate forensic evidence, hindering the Company's ability to identify, investigate, and recover from incidents.\n3. The risk of malicious attacks aimed at gaining access to confidential information, including personal information, which is heightened due to Apple's high profile and the value of the information it manages.\n4. Vulnerabilities in the Company's security measures, which may not be sufficient for all eventualities and can be susceptible to hacking, ransomware attacks, employee error, malfeasance, system error, and faulty password management.\n5. The potential for third parties to fraudulently induce employees or customers to disclose sensitive information, leading to unauthorized access to systems and services.\n6. The impact of geopolitical tensions or conflict, which can escalate attacks against the Company and its customers. \n\nThese risks can adversely affect the Company's business, reputation, and financial condition.",
-    "sources": [
-      {
-        "source_file": "AAPL_10-K_2025-10-31.txt",
-        "chunk_id": "AAPL_10-K_2025-10-31_chunk_0051",
-        "distance": 0.6828024387359619,
-        "text_preview": "stock price, damage commercial relationships, and expose the Company to litigation or government investigations, potentially resulting in penalties, fines or judgments. Globally, attacks are expected to continue accelerating in both frequency and sophistication with increasing use by actors of tools and techniques that are designed to circumvent controls, avoid detection, and remove or obfuscate forensic evidence, all of which hinders the Company\u2019s ability to identify, investigate and recover fr"
-      },
-      {
-        "source_file": "AAPL_10-K_2024-11-01.txt",
-        "chunk_id": "AAPL_10-K_2024-11-01_chunk_0079",
-        "distance": 0.7943563461303711,
-        "text_preview": "any\u2019s enterprise risk management program is designed to identify, asse\nss, and monitor the Company\u2019s business risks, including financial, operational, compliance and reputational risks, and reflects management\u2019s assessment of cybersecurity risks.\nThe Audit Committee assists the Board in the oversight and monitoring of cybersecurity matters. The Audit Committee regularly reviews and discusses the Company\u2019s cybersecurity risks with management, including the Company\u2019s Head of Corporate Information "
-      },
-      {
-        "source_file": "AAPL_10-K_2023-11-03.txt",
-        "chunk_id": "AAPL_10-K_2023-11-03_chunk_0052",
-        "distance": 0.8137161731719971,
-        "text_preview": "esses.\nThe Company has implemented systems and processes intended to secure its information technology systems and prevent unauthorized access to or loss of sensitive data, and mitigate the impact of unauthorized access, including through the use of encryption and authentication technologies. As with all companies, these security measures may not be sufficient for all eventualities and may be vulnerable to hacking, ransomware attacks, employee error, malfeasance, system error, faulty password ma"
-      },
-      {
-        "source_file": "AAPL_10-K_2025-10-31.txt",
-        "chunk_id": "AAPL_10-K_2025-10-31_chunk_0079",
-        "distance": 0.8846113085746765,
-        "text_preview": "\n, including the Company\u2019s Head of Corporate Information Security, its General Counsel and the Heads of Compliance and Business Conduct, Business Assurance, and Internal Audit, and receives updates, as necessary, regarding cybersecurity incidents.\nThe Chair of the Audit Committee regularly reports the substance of such reviews and discussions to the Board, as necessary, and recommends to the Board such actions as the Audit Committee deems appropriate.\nFor a discussion of the Company\u2019s cybersecur"
-      },
-      {
-        "source_file": "AAPL_10-K_2024-11-01.txt",
-        "chunk_id": "AAPL_10-K_2024-11-01_chunk_0051",
-        "distance": 0.8852009177207947,
-        "text_preview": "al condition.\nThe Company\u2019s business also requires it to share confidential information with suppliers and other third parties. The Company relies on global suppliers that are also exposed to ransomware and other malicious attacks that can disrupt business operations. Although the Company takes steps to secure confidential information that is provided to or accessible by third parties working on the Company\u2019s behalf, such measures are not always effective and losses or unauthorized access to, or"
-      }
-    ]
-  },
-  {
-    "question": "What risks did Apple mention regarding tariffs?",
-    "ticker": "AAPL",
-    "expected_keywords": [
-      "tariff",
-      "trade",
-      "import",
-      "cost"
-    ],
-    "matched_keywords": [
-      "tariff",
-      "import"
-    ],
-    "keyword_score": 0.5,
-    "answer_failed": false,
-    "retrieval_time_seconds": 0.3047311305999756,
-    "num_sources": 5,
-    "answer": "Apple mentioned that new U.S. tariffs were announced beginning in the second quarter of 2025, which included additional tariffs on imports from several countries. In response, other countries have imposed or threatened to impose reciprocal tariffs on imports from the U.S. These tariffs and other measures can materially adversely affect the Company's business and supply chain, particularly if they apply to countries where Apple derives a significant portion of its revenues. The Company also noted that such restrictions can be announced with little or no advance notice, creating uncertainty and potentially significant disruptions in global supply chains.",
-    "sources": [
-      {
-        "source_file": "AAPL_10-K_2025-10-31.txt",
-        "chunk_id": "AAPL_10-K_2025-10-31_chunk_0088",
-        "distance": 0.7385902404785156,
-        "text_preview": " years to realign the Company\u2019s fiscal quarters with calendar quarters, which occurred in the first quarter of 2023. The Company\u2019s fiscal years 2025 and 2024 spanned 52 weeks each, whereas fiscal year 2023 spanned 53 weeks.\nMacroeconomic Conditions\nMacroeconomic conditions, including inflation, interest rates and currency fluctuations, have directly and indirectly impacted, and could in the future materially impact, the Company\u2019s results of operations and financial condition.\nApple Inc. | 2025 F"
-      },
-      {
-        "source_file": "AAPL_10-K_2024-11-01.txt",
-        "chunk_id": "AAPL_10-K_2024-11-01_chunk_0023",
-        "distance": 0.7747186422348022,
-        "text_preview": "rations, financial condition and stock price.\nApple Inc. | 2024 Form 10-K | 5\nThe Company\u2019s business can be impacted by political events, trade and other international disputes, geopolitical tensions, conflict, terrorism, natural disasters, public health issues, industrial accidents and other business interruptions.\nPolitical events, trade and other international disputes, geopolitical tensions, conflict, terrorism, natural disasters, public health issues, industrial accidents and other business"
-      },
-      {
-        "source_file": "AAPL_10-K_2025-10-31.txt",
-        "chunk_id": "AAPL_10-K_2025-10-31_chunk_0025",
-        "distance": 0.7978476285934448,
-        "text_preview": "pany\u2019s business and results of operations. Trade and other international disputes can also have an adverse impact on the overall macroeconomic environment and result in shifts and reductions in consumer spending and negative consumer sentiment for the Company\u2019s products and services, all of which can further adversely affect the Company\u2019s business and results of operations. Such restrictions can be announced with little or no advance notice, which can create uncertainty, and the Company may not "
-      },
-      {
-        "source_file": "AAPL_10-K_2025-10-31.txt",
-        "chunk_id": "AAPL_10-K_2025-10-31_chunk_0023",
-        "distance": 0.8449974060058594,
-        "text_preview": "cial instruments. These and other impacts can materially adversely affect the Company\u2019s business, results of operations, financial condition and stock price.\nApple Inc. | 2025 Form 10-K | 5\nThe Company\u2019s business can be impacted by political events, trade and other international disputes, geopolitical tensions, conflict, terrorism, natural disasters, public health issues, industrial accidents and other business interruptions.\nPolitical events, trade and other international disputes, geopolitical"
-      },
-      {
-        "source_file": "AAPL_10-K_2025-10-31.txt",
-        "chunk_id": "AAPL_10-K_2025-10-31_chunk_0075",
-        "distance": 0.8478966951370239,
-        "text_preview": "rnational tax rules, including the introduction of global minimum tax standards. The Company\u2019s effective tax rates are affected by changes in the mix of earnings in countries with differing statutory tax rates, changes in the valuation of deferred tax assets and liabilities, the introduction of new taxes, and changes in tax laws or their interpretation. The application of tax laws may be uncertain, require significant judgment and be subject to differing interpretations.\nThe Company is also subj"
-      }
-    ]
-  },
-  {
-    "question": "What risks did Apple mention regarding competition?",
-    "ticker": "AAPL",
-    "expected_keywords": [
-      "competition",
-      "competitors",
-      "pricing",
-      "market"
-    ],
-    "matched_keywords": [
-      "competition",
-      "competitors"
-    ],
-    "keyword_score": 0.5,
-    "answer_failed": false,
-    "retrieval_time_seconds": 0.670966386795044,
-    "num_sources": 5,
-    "answer": "Apple mentioned several risks regarding competition, including:\n\n1. Aggressive price competition and downward pressure on gross margins.\n2. Frequent introduction of new products and services, leading to short product life cycles.\n3. Evolving industry standards and continual improvement in product performance.\n4. Rapid adoption of technological advancements by competitors.\n5. Price sensitivity among consumers and businesses.\n6. Competitors may have the resources to offer products at little or no profit or even at a loss.\n7. The risk of competitors imitating Apple's products and infringing on its intellectual property.\n\nAdditionally, Apple noted that its ability to compete successfully depends on the timely introduction of innovative products and services, and that failure to do so could adversely affect its business, reputation, financial condition, and stock price.",
-    "sources": [
-      {
-        "source_file": "AAPL_10-K_2025-10-31.txt",
-        "chunk_id": "AAPL_10-K_2025-10-31_chunk_0032",
-        "distance": 0.5840094089508057,
-        "text_preview": "mpetitors have broad product lines, low-priced products, large installed bases of active devices, and large customer bases. Competition has been particularly intense as competitors have aggressively cut prices and lowered product margins. Certain competitors have the resources, experience or cost structures to provide products and services at little or no profit or even at a loss. The Company has a minority market share in the global smartphone, personal computer, tablet and wearables markets, a"
-      },
-      {
-        "source_file": "AAPL_10-K_2025-10-31.txt",
-        "chunk_id": "AAPL_10-K_2025-10-31_chunk_0011",
-        "distance": 0.649169921875,
-        "text_preview": "ales.\nCompetition\nThe markets for the Company\u2019s products and services are highly competitive and are characterized by aggressive price competition, downward pressure on gross margins, continual improvement in product performance, and price sensitivity on the part of consumers and businesses. The markets in which the Company competes are further defined by frequent introduction of new products and services, short product life cycles, evolving industry standards, and rapid adoption of technologica"
-      },
-      {
-        "source_file": "AAPL_10-K_2023-11-03.txt",
-        "chunk_id": "AAPL_10-K_2023-11-03_chunk_0011",
-        "distance": 0.6536610722541809,
-        "text_preview": " downward pressure on gross margins, frequent introduction of new products and services, short product life cycles, evolving industry standards, continual improvement in product price and performance characteristics, rapid adoption of technological advancements by competitors, and price sensitivity on the part of consumers and businesses. Many of the Company\u2019s competitors seek to compete primarily through aggressive pricing and very low cost structures, and by imitating the Company\u2019s products an"
-      },
-      {
-        "source_file": "AAPL_10-K_2024-11-01.txt",
-        "chunk_id": "AAPL_10-K_2024-11-01_chunk_0011",
-        "distance": 0.6619804501533508,
-        "text_preview": " and are characterized by aggressive price competition and resulting downward pressure on gross margins, frequent introduction of new products and services, short product life cycles, evolving industry standards, continual improvement in product price and performance characteristics, rapid adoption of technological advancements by competitors, and price sensitivity on the part of consumers and businesses. Many of the Company\u2019s competitors seek to compete primarily through aggressive pricing and "
-      },
-      {
-        "source_file": "AAPL_10-K_2023-11-03.txt",
-        "chunk_id": "AAPL_10-K_2023-11-03_chunk_0028",
-        "distance": 0.6662684082984924,
-        "text_preview": "s and related services. As a result, the Company must make significant investments in R&D. There can be no assurance these investments will achieve expected returns, and the Company may not be able to develop and market new products and services successfully.\nApple Inc. | 2023 Form 10-K | 6\nThe Company currently holds a significant number of patents, trademarks and copyrights and has registered, and applied to register, additional patents, trademarks and copyrights. In contrast, many of the Comp"
-      }
-    ]
-  },
-  {
-    "question": "What risks did Apple mention regarding intellectual property?",
-    "ticker": "AAPL",
-    "expected_keywords": [
-      "intellectual",
-      "property",
-      "patent",
-      "license"
-    ],
-    "matched_keywords": [
-      "intellectual",
-      "property",
-      "patent",
-      "license"
-    ],
-    "keyword_score": 1.0,
-    "answer_failed": false,
-    "retrieval_time_seconds": 0.5873541831970215,
-    "num_sources": 5,
-    "answer": "Apple mentioned several risks regarding intellectual property, including:\n\n1. Competitors may infringe on Apple's intellectual property, which could adversely affect the company's ability to maintain a competitive advantage.\n2. Effective intellectual property protection is not consistently available in every country where Apple operates.\n3. The company may face challenges in obtaining necessary licenses for third-party intellectual property, which could impact its ability to sell certain products or services.\n4. There is a risk that Apple's products and services could unknowingly infringe on existing patents or intellectual property rights of others, and while licenses can generally be obtained, there is no guarantee they can be secured on reasonable terms or at all.",
-    "sources": [
-      {
-        "source_file": "AAPL_10-K_2023-11-03.txt",
-        "chunk_id": "AAPL_10-K_2023-11-03_chunk_0028",
-        "distance": 0.6782344579696655,
-        "text_preview": "s and related services. As a result, the Company must make significant investments in R&D. There can be no assurance these investments will achieve expected returns, and the Company may not be able to develop and market new products and services successfully.\nApple Inc. | 2023 Form 10-K | 6\nThe Company currently holds a significant number of patents, trademarks and copyrights and has registered, and applied to register, additional patents, trademarks and copyrights. In contrast, many of the Comp"
-      },
-      {
-        "source_file": "AAPL_10-K_2023-11-03.txt",
-        "chunk_id": "AAPL_10-K_2023-11-03_chunk_0015",
-        "distance": 0.6999481320381165,
-        "text_preview": "gn countries. Although the Company believes the ownership of such intellectual property rights is an important factor in differentiating its business and that its success does depend in part on such ownership, the Company relies primarily on the innovative skills, technical competence and marketing abilities of its personnel.\nThe Company regularly files patent, design, copyright and trademark applications to protect innovations arising from its research, development, design and marketing, and is"
-      },
-      {
-        "source_file": "AAPL_10-K_2024-11-01.txt",
-        "chunk_id": "AAPL_10-K_2024-11-01_chunk_0041",
-        "distance": 0.7402061223983765,
-        "text_preview": "services are designed to include intellectual property owned by third parties, which requires licenses from those third parties. In addition, because of technological changes in the industries in which the Company currently competes or in the future may compete, current extensive patent coverage and the rapid rate of issuance of new patents, the Company\u2019s products and services can unknowingly infringe existing patents or intellectual property rights of others. From time to time, the Company has "
-      },
-      {
-        "source_file": "AAPL_10-K_2025-10-31.txt",
-        "chunk_id": "AAPL_10-K_2025-10-31_chunk_0016",
-        "distance": 0.7492519617080688,
-        "text_preview": "ess does depend in part on such ownership, the Company relies primarily on the innovative skills, technical competence and marketing abilities of its personnel.\nThe Company regularly files patent, design, copyright and trademark applications to protect innovations arising from its hardware, software and service research, development, design and marketing, and is currently pursuing thousands of applications around the world. Over time, the Company has accumulated a large portfolio of issued and r"
-      },
-      {
-        "source_file": "AAPL_10-K_2023-11-03.txt",
-        "chunk_id": "AAPL_10-K_2023-11-03_chunk_0038",
-        "distance": 0.8000511527061462,
-        "text_preview": "t offers. Failure to do so can result in widespread technical and performance issues affecting the Company\u2019s products and services. In addition, the Company can be exposed to product liability claims, recalls, product replacements or modifications, write-offs of inventory, property, plant and equipment or intangible assets, and significant warranty and other expenses, including litigation costs and regulatory fines. Quality problems can also adversely affect the experience for users of the Compa"
-      }
-    ]
-  },
-  {
-    "question": "What risks did Microsoft mention about cloud services?",
-    "ticker": "MSFT",
-    "expected_keywords": [
-      "cloud",
-      "infrastructure",
-      "fraud",
-      "operational"
-    ],
-    "matched_keywords": [
-      "cloud",
-      "infrastructure",
-      "fraud",
-      "operational"
-    ],
-    "keyword_score": 1.0,
-    "answer_failed": false,
-    "retrieval_time_seconds": 0.7512354850769043,
-    "num_sources": 5,
-    "answer": "Microsoft mentioned several risks related to cloud services, including:\n\n1. **Fraud and Abuse**: Users may engage in fraudulent activities such as unauthorized account use, payment fraud, or violations of terms of service, which could adversely impact revenue and cause reputational damage.\n\n2. **Execution and Competitive Risks**: The company faces execution risks in bringing compelling cloud-based experiences to market and maintaining the utility and performance of its services across various devices. Additionally, competitive pressures from rapidly evolving cloud services from competitors pose risks to market share and profitability.\n\n3. **Infrastructure Challenges**: The complexity and expense of maintaining and expanding the necessary infrastructure for cloud services, including datacenters and internet connectivity, present significant operational challenges. This includes risks related to the availability of land, energy, and components, as well as potential inefficiencies or operational failures.\n\n4. **Market Share and Scale**: There is a risk that Microsoft may not establish sufficient market share in cloud services to achieve the scale necessary for business objectives.\n\n5. **Dynamic Market Conditions**: The cloud services market is influenced by rapidly changing customer preferences, competitive developments, and macroeconomic factors, which can affect demand and operational success.",
-    "sources": [
-      {
-        "source_file": "MSFT_10-K_2023-07-27.txt",
-        "chunk_id": "MSFT_10-K_2023-07-27_chunk_0073",
-        "distance": 0.7092976570129395,
-        "text_preview": "ave specific requirements for cloud services and may present enhanced risks.\nWe are devoting significant resources to develop and deploy our cloud-based strategies. The Windows ecosystem must continue to evolve with this changing environment. We embrace cultural and organizational changes to drive accountability and eliminate obstacles to innovation. Our intelligent cloud and intelligent edge offerings are connected to the growth of the Internet of Things (\u201cIoT\u201d), a network of distributed and in"
-      },
-      {
-        "source_file": "MSFT_10-K_2023-07-27.txt",
-        "chunk_id": "MSFT_10-K_2023-07-27_chunk_0075",
-        "distance": 0.7418164014816284,
-        "text_preview": "y impact gross margins and operating income.\nSome users may engage in fraudulent or abusive activities through our cloud-based services. These include unauthorized use of accounts through stolen credentials, use of stolen credit cards or other payment vehicles, failure to pay for services accessed, or other activities that violate our terms of service such as cryptocurrency mining or launching cyberattacks. If our efforts to detect such violations or our actions to control these types of fraud a"
-      },
-      {
-        "source_file": "MSFT_10-K_2023-07-27.txt",
-        "chunk_id": "MSFT_10-K_2023-07-27_chunk_0096",
-        "distance": 0.809658408164978,
-        "text_preview": " on our websites and in our datacenters. Our datacenters depend on the availability of permitted and buildable land,  predictable energy, networking supplies, and servers, including graphics processing units (\u201cGPUs\u201d) and other components. The cost or availability of these dependencies could be adversely affected by a variety of factors, including the transition to a clean energy economy, local and regional environmental regulations, and geopolitical disruptions. These demands continue to increas"
-      },
-      {
-        "source_file": "MSFT_10-K_2023-07-27.txt",
-        "chunk_id": "MSFT_10-K_2023-07-27_chunk_0072",
-        "distance": 0.8138642311096191,
-        "text_preview": "se firms do not bear the full costs of research and development for the open source products. Some open source products mimic the features and functionality of our products.\nThe competitive pressures described above may cause decreased sales volumes, price reductions, and/or increased operating costs, such as for research and development, marketing, and sales incentives. This may lead to lower revenue, gross margins, and operating income.\nOur increasing focus on cloud-based services presents exe"
-      },
-      {
-        "source_file": "MSFT_10-K_2025-07-30.txt",
-        "chunk_id": "MSFT_10-K_2025-07-30_chunk_0118",
-        "distance": 0.8410083651542664,
-        "text_preview": "conceive new products, new technologies, or new ideas that can further transform the industry and our business. At Microsoft, we push the boundaries of what is possible through a broad range of research and development activities that seek to identify and address the changing demands of customers and users, industry trends, and competitive forces.\nMicrosoft and OpenAI maintain a long-term strategic partnership originally established in 2019. Microsoft is a major investor in OpenAI, and the compa"
-      }
-    ]
-  },
-  {
-    "question": "What cybersecurity risks did Microsoft discuss?",
-    "ticker": "MSFT",
-    "expected_keywords": [
-      "cyber",
-      "security",
-      "threat",
-      "vulnerabilities"
-    ],
-    "matched_keywords": [
-      "cyber",
-      "security",
-      "threat"
-    ],
-    "keyword_score": 0.75,
-    "answer_failed": false,
-    "retrieval_time_seconds": 0.4882538318634033,
-    "num_sources": 5,
-    "answer": "Microsoft discussed various cybersecurity risks, including the need to continuously monitor cybersecurity threats, enhance the security of their products, and invest in cybersecurity infrastructure. They also highlighted the importance of collaboration with peers, customers, service providers, regulators, and governments to improve cybersecurity defenses and resiliency. Presentations to the Board of Directors cover topics such as cybersecurity threats, incidents, top risks, remediation efforts, internal and third-party assessments, and the functioning of their incident response program. Additionally, they mentioned risks related to fraudulent activities through their cloud-based services, such as unauthorized account use and cyberattacks.",
-    "sources": [
-      {
-        "source_file": "MSFT_10-K_2024-07-30.txt",
-        "chunk_id": "MSFT_10-K_2024-07-30_chunk_0131",
-        "distance": 0.8028855323791504,
-        "text_preview": " under constant and increasing threat. As discussed above, our business strategy is tied to the SFI and we are committed to continuously monitoring cybersecurity threats, enhancing the security of our products, investing in our cybersecurity infrastructure, and collaborating with peers, customers, service providers, regulators, and governments to advance our and the entire digital ecosystem\u2019s cybersecurity defenses and resiliency.\nGOVERNANCE\nOur Board of Directors oversees cybersecurity risk. Cy"
-      },
-      {
-        "source_file": "MSFT_10-K_2025-07-30.txt",
-        "chunk_id": "MSFT_10-K_2025-07-30_chunk_0110",
-        "distance": 0.8062239289283752,
-        "text_preview": "m\u2019s cybersecurity defenses and resiliency.\nGOVERNANCE\nOur Board of Directors oversees cybersecurity risk.\nCybersecurity reviews by the Board are scheduled to occur at least quarterly, or more frequently as determined to be necessary or advisable.\nPresentations to the Board of Directors are made by senior management, including our Chief Information Security Officer (\u201cCISO\u201d), our EVP of Microsoft Security, our EVP of Cloud + AI, and the head of our Customer Security and Trust organization.\nThe pre"
-      },
-      {
-        "source_file": "MSFT_10-K_2023-07-27.txt",
-        "chunk_id": "MSFT_10-K_2023-07-27_chunk_0075",
-        "distance": 0.8503051996231079,
-        "text_preview": "y impact gross margins and operating income.\nSome users may engage in fraudulent or abusive activities through our cloud-based services. These include unauthorized use of accounts through stolen credentials, use of stolen credit cards or other payment vehicles, failure to pay for services accessed, or other activities that violate our terms of service such as cryptocurrency mining or launching cyberattacks. If our efforts to detect such violations or our actions to control these types of fraud a"
-      },
-      {
-        "source_file": "MSFT_10-K_2024-07-30.txt",
-        "chunk_id": "MSFT_10-K_2024-07-30_chunk_0132",
-        "distance": 0.872111439704895,
-        "text_preview": " escalation process in place to inform senior management and the Board of significant issues. Cybersecurity issues are also considered during separate Board meeting discussions regarding important matters like ERM, audit issues, operational budgeting, business continuity planning, mergers and acquisitions, brand management, and other relevant matters.\nOur CISO leads the strategy, engineering, and operations of cybersecurity across the company, and reports to the EVP of Microsoft Security. Our CI"
-      },
-      {
-        "source_file": "MSFT_10-K_2025-07-30.txt",
-        "chunk_id": "MSFT_10-K_2025-07-30_chunk_0111",
-        "distance": 0.8762611746788025,
-        "text_preview": "the strategy, engineering, and operations of cybersecurity across the company, and reports to the EVP of Cloud + AI.\nOur CISO has extensive experience assessing and managing cybersecurity programs and cybersecurity risk.\nBefore joining Microsoft, our CISO served in a prior Chief Technology Officer role as well as in senior leadership, engineering, and operational roles within multiple organizations.\nIn addition to the Board\u2019s oversight of cybersecurity risk, to support the CISO, we have establis"
-      }
-    ]
-  },
-  {
-    "question": "What risks did Microsoft mention regarding artificial intelligence?",
-    "ticker": "MSFT",
-    "expected_keywords": [
-      "artificial intelligence",
       "AI",
-      "responsible",
-      "regulation"
+      "risk",
+      "artificial intelligence",
+      "competition"
     ],
     "matched_keywords": [
-      "artificial intelligence",
-      "AI"
+      "AI",
+      "risk"
     ],
     "keyword_score": 0.5,
-    "answer_failed": false,
-    "retrieval_time_seconds": 0.5861515998840332,
+    "answer_failed": true,
+    "retrieval_time_seconds": 1.077634572982788,
     "num_sources": 5,
-    "answer": "Microsoft mentioned several risks regarding artificial intelligence, including:\n\n1. AI algorithms or training methodologies may be flawed.\n2. Datasets may be overbroad, insufficient, or contain biased or inaccurate information.\n3. Content generated by AI systems may be offensive, illegal, inaccurate, or otherwise harmful.\n4. Ineffective or inadequate AI development or deployment practices could result in incidents that impair the acceptance of AI solutions or cause harm to individuals, customers, or society.\n5. Human review of certain outputs may be required.\n6. Implementation of AI systems could result in legal liability, regulatory action, brand, reputational, or competitive harm.\n7. New proposed legislation regulating AI could pose additional risks.\n\nThese challenges could affect the adoption of AI and, consequently, Microsoft's business.",
+    "answer": "Microsoft, Meta, and NVIDIA all discuss significant AI-related risks in their filings, but they emphasize different aspects of these risks.\n\n**Microsoft** highlights risks associated with flawed AI algorithms, biased datasets, and the potential for AI-generated content to be harmful or illegal. They express concerns about the implications of ineffective AI development practices, which could lead to reputational damage, legal liability, and regulatory action. Microsoft also notes the necessity of human review for certain AI outputs and the potential for their AI systems to impact personal health and safety.\n\n**Meta** focuses on the risks tied to the development and deployment of AI, particularly in relation to generative AI and superintelligence. They mention concerns about harmful content, misinformation, bias, and legal liabilities, including issues of intellectual property and consumer protection. Meta also points out the uncertainty surrounding the application of laws to AI-generated content and the potential for increased regulatory scrutiny.\n\n**NVIDIA** is not mentioned in the provided context, so I do not know their specific AI-related risks.\n\nIn summary, while all three companies acknowledge the potential for reputational harm and legal liabilities associated with AI, Microsoft emphasizes the technical and operational challenges, Meta focuses on the implications of content and regulatory issues, and NVIDIA's stance is not available in the context provided.",
     "sources": [
+      {
+        "source_file": "MSFT_10-K_2024-07-30.txt",
+        "chunk_id": "MSFT_10-K_2024-07-30_chunk_0093",
+        "distance": 0.6537572145462036,
+        "text_preview": " reputational or competitive harm or liability\n. We are building AI into many of our offerings, including our productivity services, and we are also making AI available for our customers to use in solutions that they build. This AI may be developed by Microsoft or others, including our strategic partner, OpenAI. We expect these elements of our business to grow. We envision a future in which AI operating in devices, applications, and the cloud helps our customers be more productive in their work "
+      },
       {
         "source_file": "MSFT_10-K_2023-07-27.txt",
         "chunk_id": "MSFT_10-K_2023-07-27_chunk_0094",
-        "distance": 0.5027817487716675,
+        "distance": 0.6585932970046997,
         "text_preview": "s, and we are also making AI available for our customers to use in solutions that they build. This AI may be developed by Microsoft or others, including our strategic partner, OpenAI. We expect these elements of our business to grow. We envision a future in which AI operating in our devices, applications, and the cloud helps our customers be more productive in their work and personal lives. As with many innovations, AI presents risks and challenges that could affect its adoption, and therefore o"
       },
       {
         "source_file": "MSFT_10-K_2024-07-30.txt",
-        "chunk_id": "MSFT_10-K_2024-07-30_chunk_0093",
-        "distance": 0.5122218132019043,
-        "text_preview": " reputational or competitive harm or liability\n. We are building AI into many of our offerings, including our productivity services, and we are also making AI available for our customers to use in solutions that they build. This AI may be developed by Microsoft or others, including our strategic partner, OpenAI. We expect these elements of our business to grow. We envision a future in which AI operating in devices, applications, and the cloud helps our customers be more productive in their work "
-      },
-      {
-        "source_file": "MSFT_10-K_2024-07-30.txt",
         "chunk_id": "MSFT_10-K_2024-07-30_chunk_0092",
-        "distance": 0.5863810777664185,
+        "distance": 0.7374492883682251,
         "text_preview": "n may have multiple layers of hardware, sensors, processors, software, and firmware, several of which we may not develop or control, and may have limited ability to be updated or patched. Further, customers control our products and services, including our AI products, within their environments, and may deploy them in high-risk scenarios or utilize them inappropriately. As a result, our products and services may increasingly affect personal health and safety. Our products may also collect large a"
       },
       {
         "source_file": "MSFT_10-K_2025-07-30.txt",
         "chunk_id": "MSFT_10-K_2025-07-30_chunk_0075",
-        "distance": 0.62071692943573,
+        "distance": 0.7507874965667725,
         "text_preview": " costs, damage our reputation, or adversely affect our results of operations.\n22\nPART I\nItem 1A\nIssues in the development, deployment, and use of AI may result in reputational or competitive harm or liability\n. We are building AI into many of our offerings, including our productivity services, and we are also making AI available for our customers to use in solutions that they build. This AI may be developed by Microsoft or others, including our strategic partner, OpenAI. We expect these elements"
       },
       {
-        "source_file": "MSFT_10-K_2023-07-27.txt",
-        "chunk_id": "MSFT_10-K_2023-07-27_chunk_0093",
-        "distance": 0.6490206718444824,
-        "text_preview": "s great potential also carries substantial risks. IoT products and services may contain defects in design, manufacture, or operation that make them insecure or ineffective for their intended purposes. An IoT solution has multiple layers of hardware, sensors, processors, software, and firmware, several of which we may not develop or control. Each layer, including the weakest layer, can impact the security of the whole system. Many IoT devices have limited interfaces and ability to be updated or p"
-      }
-    ]
-  },
-  {
-    "question": "What risks did Microsoft mention regarding regulation?",
-    "ticker": "MSFT",
-    "expected_keywords": [
-      "regulation",
-      "government",
-      "compliance",
-      "legal"
-    ],
-    "matched_keywords": [
-      "regulation",
-      "government",
-      "compliance"
-    ],
-    "keyword_score": 0.75,
-    "answer_failed": false,
-    "retrieval_time_seconds": 0.7565605640411377,
-    "num_sources": 5,
-    "answer": "Microsoft mentioned several risks regarding regulation, including:\n\n1. Government enforcement under competition laws and new market regulations may limit how Microsoft designs and markets its products.\n2. Increased scrutiny from government agencies under U.S. and foreign competition laws, particularly in large markets like the EU, U.S., and China.\n3. Potential fines or hindrances to providing software benefits to consumers and businesses due to competition law enforcement actions and new market regulations.\n4. Compliance with data regulations may require changes in services or business practices, leading to increased costs, lower revenue, and reduced efficiency.\n5. Failure to comply with existing or new rules may result in significant penalties, reputational damage, and loss of customers. \n\nThese risks could adversely affect Microsoft's business and results of operations.",
-    "sources": [
-      {
-        "source_file": "MSFT_10-K_2024-07-30.txt",
-        "chunk_id": "MSFT_10-K_2024-07-30_chunk_0099",
-        "distance": 0.676066517829895,
-        "text_preview": " or associated software could result in recalls, safety alerts, or product liability claims, which could adversely affect our business and results of operations.\n27\nPART I\nItem 1A\nLEGAL, REGULATORY, AND LITIGATION RISKS\nGovernment enforcement under competition laws and new market regulation may limit how we design and market our products.\nGovernment agencies closely scrutinize us under U.S. and foreign competition laws. Governments are actively enforcing competition laws and regulations and enac"
-      },
-      {
-        "source_file": "MSFT_10-K_2023-07-27.txt",
-        "chunk_id": "MSFT_10-K_2023-07-27_chunk_0099",
-        "distance": 0.7265151739120483,
-        "text_preview": "ortages, legal or regulatory changes that restrict supply sources, or other reasons, we may not obtain timely replacement supplies, resulting in reduced sales or inadequate datacenter capacity to support the delivery and continued development of our products and services. Component shortages, excess or obsolete inventory, or price reductions resulting in inventory adjustments may increase our cost of revenue. Xbox consoles, Surface devices, datacenter servers, and other hardware are assembled in"
-      },
-      {
-        "source_file": "MSFT_10-K_2024-07-30.txt",
-        "chunk_id": "MSFT_10-K_2024-07-30_chunk_0100",
-        "distance": 0.7334655523300171,
-        "text_preview": "rutinize the design of high-volume Microsoft products and the terms on which we make certain technologies used in these products, such as file formats, programming interfaces, and protocols, available to other companies. Flagship product releases such as Microsoft 365 and Windows can receive significant scrutiny under EU or other competition laws.\nOur portfolio of first-party devices continues to grow; at the same time, our OEM partners offer a large variety of devices for our platforms. As a re"
-      },
-      {
-        "source_file": "MSFT_10-K_2024-07-30.txt",
-        "chunk_id": "MSFT_10-K_2024-07-30_chunk_0107",
-        "distance": 0.7586621642112732,
-        "text_preview": "and to customer perceptions of quality. Our ability to use data in this way may be constrained by regulatory developments that impede realizing the expected return from this investment. Ongoing legal analyses, reviews, and inquiries by regulators of Microsoft practices, or relevant practices of other organizations, may result in burdensome or inconsistent requirements, including data sovereignty and localization requirements, affecting the location, movement, collection, and use of our customer "
-      },
-      {
-        "source_file": "MSFT_10-K_2023-07-27.txt",
-        "chunk_id": "MSFT_10-K_2023-07-27_chunk_0106",
-        "distance": 0.7641992568969727,
-        "text_preview": "il to comply, or if regulators assert we have failed to comply (including in response to complaints made by customers), it may lead to regulatory enforcement actions, which can result in significant monetary penalties, private lawsuits, reputational damage, blockage of international data transfers, and loss of customers. The highest fines assessed under GDPR have recently been increasing, especially against large technology companies. Jurisdictions around the world, such as China, India, and sta"
-      }
-    ]
-  },
-  {
-    "question": "What risks did Microsoft mention regarding data security?",
-    "ticker": "MSFT",
-    "expected_keywords": [
-      "data",
-      "security",
-      "privacy",
-      "breach"
-    ],
-    "matched_keywords": [
-      "data",
-      "security"
-    ],
-    "keyword_score": 0.5,
-    "answer_failed": false,
-    "retrieval_time_seconds": 0.270249605178833,
-    "num_sources": 5,
-    "answer": "Microsoft mentioned several risks regarding data security, including:\n\n1. **Perceptions of Data Protection**: There is a risk that perceptions regarding the collection, use, and retention of personal information not being satisfactorily protected could inhibit sales of their products or limit the adoption of their cloud-based solutions.\n\n2. **Inability to Protect Information**: Microsoft may not be able to protect information in their products and services from unauthorized use by others. Changes in laws or interpretations may weaken their ability to prevent third parties from scraping or gathering information.\n\n3. **Fraudulent Activities**: Users may engage in fraudulent or abusive activities through their cloud-based services, such as unauthorized account use or launching cyberattacks, which could adversely impact revenue and cause reputational damage.\n\n4. **Operational Complexities**: Maintaining and securing their infrastructure is complex and expensive, and operational failures could lead to temporary or permanent loss of customer data.",
-    "sources": [
-      {
-        "source_file": "MSFT_10-K_2023-07-27.txt",
-        "chunk_id": "MSFT_10-K_2023-07-27_chunk_0090",
-        "distance": 0.7680927515029907,
-        "text_preview": "In the U.S. and elsewhere, we advocate for transparency concerning these requests and appropriate limitations on government authority to compel disclosure. Despite our efforts to protect customer and user data, perceptions that the collection, use, and retention of personal information is not satisfactorily protected could inhibit sales of our products or services and could limit adoption of our cloud-based solutions by consumers, businesses, and government entities. Additional security measures"
-      },
-      {
-        "source_file": "MSFT_10-K_2024-07-30.txt",
-        "chunk_id": "MSFT_10-K_2024-07-30_chunk_0089",
-        "distance": 0.8187221884727478,
-        "text_preview": "e requests and appropriate limitations on government authority to compel disclosure. Despite our efforts to protect customer and user data, perceptions that the collection, use, and retention of personal information is not satisfactorily protected could inhibit sales of our products or services and could limit adoption of our cloud-based solutions by consumers, businesses, and government entities. Additional security measures we may take to address customer or user concerns, or constraints on ou"
-      },
-      {
-        "source_file": "MSFT_10-K_2025-07-30.txt",
-        "chunk_id": "MSFT_10-K_2025-07-30_chunk_0071",
-        "distance": 0.8247353434562683,
-        "text_preview": " elsewhere, we advocate for transparency concerning these requests and appropriate limitations on government authority to compel disclosure. Despite our efforts to protect customer and user data, perceptions that the collection, use, and retention of personal information is not satisfactorily protected could inhibit sales of our products or services and could limit adoption of our cloud-based solutions by consumers, businesses, and government entities. Additional security measures we take to add"
-      },
-      {
-        "source_file": "MSFT_10-K_2023-07-27.txt",
-        "chunk_id": "MSFT_10-K_2023-07-27_chunk_0075",
-        "distance": 0.8384801149368286,
-        "text_preview": "y impact gross margins and operating income.\nSome users may engage in fraudulent or abusive activities through our cloud-based services. These include unauthorized use of accounts through stolen credentials, use of stolen credit cards or other payment vehicles, failure to pay for services accessed, or other activities that violate our terms of service such as cryptocurrency mining or launching cyberattacks. If our efforts to detect such violations or our actions to control these types of fraud a"
-      },
-      {
-        "source_file": "MSFT_10-K_2023-07-27.txt",
-        "chunk_id": "MSFT_10-K_2023-07-27_chunk_0096",
-        "distance": 0.8623918294906616,
-        "text_preview": " on our websites and in our datacenters. Our datacenters depend on the availability of permitted and buildable land,  predictable energy, networking supplies, and servers, including graphics processing units (\u201cGPUs\u201d) and other components. The cost or availability of these dependencies could be adversely affected by a variety of factors, including the transition to a clean energy economy, local and regional environmental regulations, and geopolitical disruptions. These demands continue to increas"
-      }
-    ]
-  },
-  {
-    "question": "What AI-related risks did Meta discuss?",
-    "ticker": "META",
-    "expected_keywords": [
-      "artificial intelligence",
-      "AI",
-      "initiatives",
-      "financial"
-    ],
-    "matched_keywords": [
-      "AI",
-      "financial"
-    ],
-    "keyword_score": 0.5,
-    "answer_failed": false,
-    "retrieval_time_seconds": 0.3427011966705322,
-    "num_sources": 5,
-    "answer": "Meta discussed several AI-related risks, including:\n\n1. Development and deployment risks associated with harmful or illegal content, accuracy, misinformation, and deepfakes.\n2. Risks of bias, discrimination, toxicity, and consumer protection issues.\n3. Legal risks related to intellectual property infringement, defamation, data privacy, and cybersecurity.\n4. Potential for new or enhanced governmental or regulatory scrutiny and enforcement, litigation, or other legal liabilities.\n5. Ethical concerns and negative consumer perceptions regarding automation and AI.\n6. Activities that threaten people's safety or well-being, both online and offline.\n7. Uncertainty regarding how laws related to online services and intermediary liability will apply to AI-generated content.\n8. The complexity and rapid development of AI, which may lead to evolving regulatory frameworks that could impact their business.\n\nThese risks could adversely affect Meta's business, reputation, or financial results.",
-    "sources": [
-      {
         "source_file": "META_10-K_2026-01-29.txt",
         "chunk_id": "META_10-K_2026-01-29_chunk_0063",
-        "distance": 0.781665563583374,
+        "distance": 0.8012816905975342,
         "text_preview": "o, among other things, recommend relevant content across our products, enhance our advertising tools, develop new products, and develop new features for existing products, and expect to continue to increase these investments. In particular, we expect our AI initiatives will require increased investment in infrastructure and headcount. If our investments are not successful longer-term, our business and financial performance could be harmed.\nThere are significant risks involved in developing and d"
-      },
-      {
-        "source_file": "META_10-K_2025-01-30.txt",
-        "chunk_id": "META_10-K_2025-01-30_chunk_0076",
-        "distance": 0.7884242534637451,
-        "text_preview": "the usage of AI will enhance our products or services or be beneficial to our business, including our efficiency or profitability. For example, our AI-related efforts, particularly those related to generative AI, subject us to risks related to harmful or illegal content, accuracy, misinformation and deepfakes (including related to elections), bias, discrimination, toxicity, consumer protection, intellectual property infringement or misappropriation, defamation, data privacy, cybersecurity, and s"
-      },
-      {
-        "source_file": "META_10-K_2026-01-29.txt",
-        "chunk_id": "META_10-K_2026-01-29_chunk_0067",
-        "distance": 0.7886050343513489,
-        "text_preview": "ecurity attacks including spear phishing attacks, data privacy violations, other societal harms, including activities that threaten people's safety or well-being on- or offline, or to develop competing technologies. While we may mitigate certain risks associated with the improper use of our AI models through both technical measures and the inclusion of contractual restrictions on third-party use in any agreement between us and any third party, we cannot guarantee that such measures will be effec"
-      },
-      {
-        "source_file": "META_10-K_2026-01-29.txt",
-        "chunk_id": "META_10-K_2026-01-29_chunk_0064",
-        "distance": 0.8190774321556091,
-        "text_preview": "ntermediary liability, and other issues will apply to content generated by AI. In addition, we are subject to the risks of new or enhanced governmental or regulatory scrutiny and enforcement, litigation, or other legal liability, ethical concerns, negative consumer perceptions as to automation and AI, activities that threaten people's safety or well-being on- or offline, including with respect to younger users, or other societal harms or complications that could adversely affect our business, re"
-      },
-      {
-        "source_file": "META_10-K_2025-01-30.txt",
-        "chunk_id": "META_10-K_2025-01-30_chunk_0079",
-        "distance": 0.8225678205490112,
-        "text_preview": "attacks, data privacy violations, other activities that threaten people's safety or well-being on- or offline, or to develop competing technologies. While we may mitigate certain risks associated with the improper use of our AI models through both technical measures and the inclusion of contractual restrictions on third-party use in any agreement between us and any third party, we cannot guarantee that such measures will be effective. Such improper use by any third party could adversely affect o"
       }
     ]
   },
   {
-    "question": "What risks did Meta mention regarding regulation?",
-    "ticker": "META",
-    "expected_keywords": [
-      "regulation",
-      "government",
-      "compliance",
-      "legal"
-    ],
-    "matched_keywords": [
-      "regulation",
-      "government",
-      "compliance"
-    ],
-    "keyword_score": 0.75,
-    "answer_failed": false,
-    "retrieval_time_seconds": 0.4775855541229248,
-    "num_sources": 5,
-    "answer": "Meta mentioned several risks regarding regulation, including:\n\n1. The introduction of new products and expansion of activities may subject the company to additional laws, regulations, or government scrutiny, which could impose different obligations and lead to significant fines based on global revenue.\n2. The application, interpretation, and enforcement of these laws and regulations are often uncertain and may vary by jurisdiction, potentially affecting Meta's current policies and practices.\n3. Evolving laws and regulations dictate how Meta can transfer, process, or receive critical data, with past frameworks like the Privacy Shield being invalidated, leading to compliance challenges.\n4. Regulatory inquiries or investigations could result in substantial fines, require changes to business practices, divert resources, and lead to additional claims from users.\n5. Meta is also facing individual and class actions related to privacy and data use, which could have adverse effects on the business.",
-    "sources": [
-      {
-        "source_file": "META_10-K_2025-01-30.txt",
-        "chunk_id": "META_10-K_2025-01-30_chunk_0006",
-        "distance": 0.8262341022491455,
-        "text_preview": "Risk Factors\" in this Annual Report on Form 10-K. Moreover, we operate in a very competitive and rapidly changing environment. New risks emerge from time to time. It is not possible for our management to predict all risks, nor can we assess the impact of all factors on our business or the extent to which any factor, or combination of factors, may cause actual results to differ materially from those contained in any forward-looking statements we may make. In light of these risks, uncertainties an"
-      },
-      {
-        "source_file": "META_10-K_2026-01-29.txt",
-        "chunk_id": "META_10-K_2026-01-29_chunk_0029",
-        "distance": 0.8635109066963196,
-        "text_preview": "he introduction of new products, expansion of our activities in certain jurisdictions, or other actions that we may take may subject us to additional laws, regulations, or other government scrutiny. These U.S. federal and state, EU, and other international laws and regulations may impose different obligations from each other and create the potential for significant fines to be imposed, including fines that increasingly may be calculated based on global revenue, or other consequences such as chan"
-      },
-      {
-        "source_file": "META_10-K_2026-01-29.txt",
-        "chunk_id": "META_10-K_2026-01-29_chunk_0006",
-        "distance": 0.885974645614624,
-        "text_preview": "I, Item\u00a01A, \"Risk Factors\" in this Annual Report on Form 10-K. Moreover, we operate in a very competitive and rapidly changing environment. New risks emerge from time to time. It is not possible for our management to predict all risks, nor can we assess the impact of all factors on our business or the extent to which any factor, or combination of factors, may cause actual results to differ materially from those contained in any forward-looking statements we may make. In light of these risks, unc"
-      },
-      {
-        "source_file": "META_10-K_2025-01-30.txt",
-        "chunk_id": "META_10-K_2025-01-30_chunk_0153",
-        "distance": 0.9114181995391846,
-        "text_preview": "ffect the manner in which we provide our services, or adversely affect our financial results, including by imposing significant fines that increasingly may be calculated based on global revenue.\nWe are also subject to evolving laws and regulations that dictate whether, how, and under what circumstances we can transfer, process or receive certain data that is critical to our operations, including data shared between countries or regions in which we operate and data shared among our products and s"
-      },
-      {
-        "source_file": "META_10-K_2026-01-29.txt",
-        "chunk_id": "META_10-K_2026-01-29_chunk_0218",
-        "distance": 0.9467182159423828,
-        "text_preview": "rders. For additional information, see Part\u00a0I, Item\u00a01A, \"Risk Factors\u2014Our business is subject to complex and evolving U.S. and foreign laws and regulations regarding privacy, data use, data combination, data protection, content, competition, youth, safety, consumer protection, advertising, e-commerce, and other matters\" in this Annual Report on Form 10\u2011K. Any such inquiries or investigations (including the IDPC proceedings) could subject us to substantial fines and costs, require us to change ou"
-      }
-    ]
-  },
-  {
-    "question": "What risks did Meta mention regarding privacy?",
-    "ticker": "META",
-    "expected_keywords": [
-      "privacy",
-      "data",
-      "users",
-      "regulatory"
-    ],
-    "matched_keywords": [
-      "privacy",
-      "data",
-      "users"
-    ],
-    "keyword_score": 0.75,
-    "answer_failed": false,
-    "retrieval_time_seconds": 0.3317716121673584,
-    "num_sources": 5,
-    "answer": "Meta mentioned several risks regarding privacy, including:\n\n1. The company is subject to complex and evolving U.S. and foreign laws and regulations regarding privacy, data use, and data protection, which could lead to substantial fines, changes in business practices, and additional claims from users.\n2. There are ongoing class actions alleging that Meta improperly received individuals' information from third-party websites or apps, which could result in unspecified damages and injunctive relief.\n3. The invalidation of the Privacy Shield framework for data transfer between the EU and the U.S. and the scrutiny of Standard Contractual Clauses (SCCs) could affect Meta's ability to transfer and process data, leading to compliance issues and potential fines.",
-    "sources": [
-      {
-        "source_file": "META_10-K_2025-01-30.txt",
-        "chunk_id": "META_10-K_2025-01-30_chunk_0006",
-        "distance": 0.829163134098053,
-        "text_preview": "Risk Factors\" in this Annual Report on Form 10-K. Moreover, we operate in a very competitive and rapidly changing environment. New risks emerge from time to time. It is not possible for our management to predict all risks, nor can we assess the impact of all factors on our business or the extent to which any factor, or combination of factors, may cause actual results to differ materially from those contained in any forward-looking statements we may make. In light of these risks, uncertainties an"
-      },
-      {
-        "source_file": "META_10-K_2026-01-29.txt",
-        "chunk_id": "META_10-K_2026-01-29_chunk_0218",
-        "distance": 0.85979163646698,
-        "text_preview": "rders. For additional information, see Part\u00a0I, Item\u00a01A, \"Risk Factors\u2014Our business is subject to complex and evolving U.S. and foreign laws and regulations regarding privacy, data use, data combination, data protection, content, competition, youth, safety, consumer protection, advertising, e-commerce, and other matters\" in this Annual Report on Form 10\u2011K. Any such inquiries or investigations (including the IDPC proceedings) could subject us to substantial fines and costs, require us to change ou"
-      },
-      {
-        "source_file": "META_10-K_2026-01-29.txt",
-        "chunk_id": "META_10-K_2026-01-29_chunk_0006",
-        "distance": 0.8606185913085938,
-        "text_preview": "I, Item\u00a01A, \"Risk Factors\" in this Annual Report on Form 10-K. Moreover, we operate in a very competitive and rapidly changing environment. New risks emerge from time to time. It is not possible for our management to predict all risks, nor can we assess the impact of all factors on our business or the extent to which any factor, or combination of factors, may cause actual results to differ materially from those contained in any forward-looking statements we may make. In light of these risks, unc"
-      },
-      {
-        "source_file": "META_10-K_2025-01-30.txt",
-        "chunk_id": "META_10-K_2025-01-30_chunk_0030",
-        "distance": 0.8864603042602539,
-        "text_preview": "ta among our products and services, it could affect our ability to provide our services, the manner in which we provide our services or our ability to target ads, which could adversely affect our financial results. For example, in 2016, the European Union and United States agreed to a transfer framework for data transferred from the European Union to the United States, called the Privacy Shield, but the Privacy Shield was invalidated in July 2020 by the Court of Justice of the European Union (CJ"
-      },
-      {
-        "source_file": "META_10-K_2025-01-30.txt",
-        "chunk_id": "META_10-K_2025-01-30_chunk_0153",
-        "distance": 0.8891303539276123,
-        "text_preview": "ffect the manner in which we provide our services, or adversely affect our financial results, including by imposing significant fines that increasingly may be calculated based on global revenue.\nWe are also subject to evolving laws and regulations that dictate whether, how, and under what circumstances we can transfer, process or receive certain data that is critical to our operations, including data shared between countries or regions in which we operate and data shared among our products and s"
-      }
-    ]
-  },
-  {
-    "question": "What risks did Meta mention regarding content moderation?",
-    "ticker": "META",
-    "expected_keywords": [
-      "content",
-      "moderation",
-      "harmful",
-      "enforcement"
-    ],
-    "matched_keywords": [
-      "content",
-      "moderation",
-      "enforcement"
-    ],
-    "keyword_score": 0.75,
-    "answer_failed": false,
-    "retrieval_time_seconds": 0.34279537200927734,
-    "num_sources": 5,
-    "answer": "Meta mentioned several risks regarding content moderation, including:\n\n1. **Media, Legislative, and Regulatory Scrutiny**: Since September 2021, Meta has faced scrutiny due to allegations from a former employee regarding their algorithms, advertising metrics, and content enforcement practices.\n\n2. **Failure to Respond Appropriately**: There is a risk that Meta may fail to respond quickly or appropriately to illegal or policy-violating content shared on their services, which could erode user confidence in their brands.\n\n3. **Negative Impact from User Actions**: The actions of users, especially those deemed hostile or inappropriate, can negatively affect Meta's brands. This includes issues related to users acting under false identities or disseminating misleading information.\n\n4. **Government Access to User Information**: There are perceived or actual efforts by governments to access user information for security purposes, which could also impact user trust and brand reputation.\n\nThese factors contribute to the challenges Meta faces in effectively moderating content on its platforms.",
-    "sources": [
-      {
-        "source_file": "META_10-K_2025-01-30.txt",
-        "chunk_id": "META_10-K_2025-01-30_chunk_0006",
-        "distance": 0.9303525686264038,
-        "text_preview": "Risk Factors\" in this Annual Report on Form 10-K. Moreover, we operate in a very competitive and rapidly changing environment. New risks emerge from time to time. It is not possible for our management to predict all risks, nor can we assess the impact of all factors on our business or the extent to which any factor, or combination of factors, may cause actual results to differ materially from those contained in any forward-looking statements we may make. In light of these risks, uncertainties an"
-      },
-      {
-        "source_file": "META_10-K_2025-01-30.txt",
-        "chunk_id": "META_10-K_2025-01-30_chunk_0086",
-        "distance": 0.9330635666847229,
-        "text_preview": "ent of certain of our content policies. Beginning in September 2021, we became the subject of media, legislative, and regulatory scrutiny as a result of a former employee's allegations and release of internal company documents relating to, among other things, our algorithms, advertising and user metrics, and content enforcement practices, as well as misinformation and other undesirable activity on our platform, and user well-being. In addition, in March 2018, we announced developments regarding "
-      },
-      {
-        "source_file": "META_10-K_2026-01-29.txt",
-        "chunk_id": "META_10-K_2026-01-29_chunk_0074",
-        "distance": 0.9398363828659058,
-        "text_preview": " or regulatory scrutiny of our actions or decisions regarding user privacy, data use, encryption, content, product design, algorithms, advertising, competition, generative AI, superintelligence, younger users, and other issues, including actions or decisions in connection with elections or geopolitical events, which has adversely affected, and may in the future adversely affect, our reputation and brands. For example, in January 2025, we announced certain changes to our content policies and enfo"
-      },
-      {
-        "source_file": "META_10-K_2026-01-29.txt",
-        "chunk_id": "META_10-K_2026-01-29_chunk_0199",
-        "distance": 0.9590635299682617,
-        "text_preview": ".\nItem 1B.\nUnresolved Staff Comments\nNone.\nItem 1C.\nCybersecurity\nAt Meta, cybersecurity risk management is an important part of our overall risk management efforts. Our industry is prone to cybersecurity threats and attacks, and we regularly experience cybersecurity incidents of varying degrees. We believe we are a particularly attractive target as a result of our prominence and scale, the types and volume of personal data and content on our systems, and the evolving nature of our products and "
-      },
-      {
-        "source_file": "META_10-K_2026-01-29.txt",
-        "chunk_id": "META_10-K_2026-01-29_chunk_0006",
-        "distance": 0.9693940877914429,
-        "text_preview": "I, Item\u00a01A, \"Risk Factors\" in this Annual Report on Form 10-K. Moreover, we operate in a very competitive and rapidly changing environment. New risks emerge from time to time. It is not possible for our management to predict all risks, nor can we assess the impact of all factors on our business or the extent to which any factor, or combination of factors, may cause actual results to differ materially from those contained in any forward-looking statements we may make. In light of these risks, unc"
-      }
-    ]
-  },
-  {
-    "question": "What risks did Meta mention regarding advertisers?",
-    "ticker": "META",
-    "expected_keywords": [
-      "advertisers",
-      "advertising",
-      "revenue",
-      "targeting"
-    ],
-    "matched_keywords": [
-      "advertisers",
-      "advertising",
-      "revenue"
-    ],
-    "keyword_score": 0.75,
-    "answer_failed": false,
-    "retrieval_time_seconds": 0.3422079086303711,
-    "num_sources": 5,
-    "answer": "Meta mentioned several risks regarding advertisers, including:\n\n1. Advertisers may reduce their budgets or stop doing business with Meta if ads are not delivered effectively or if they do not believe their investment will generate a competitive return compared to other alternatives.\n2. Changes to user data practices may reduce Meta's ability to effectively target ads, adversely affecting the advertising business.\n3. Decreases in user engagement and time spent on Meta's products can negatively impact advertising revenue.\n4. Product changes or inventory management decisions that alter the size, format, frequency, or prominence of ads can also affect revenue.\n5. The inability to maintain or increase marketer demand or ad pricing can harm advertising revenue.\n6. Legislative, regulatory, and platform developments may continue to adversely impact advertising revenue for the foreseeable future.",
-    "sources": [
-      {
-        "source_file": "META_10-K_2025-01-30.txt",
-        "chunk_id": "META_10-K_2025-01-30_chunk_0006",
-        "distance": 0.8730846047401428,
-        "text_preview": "Risk Factors\" in this Annual Report on Form 10-K. Moreover, we operate in a very competitive and rapidly changing environment. New risks emerge from time to time. It is not possible for our management to predict all risks, nor can we assess the impact of all factors on our business or the extent to which any factor, or combination of factors, may cause actual results to differ materially from those contained in any forward-looking statements we may make. In light of these risks, uncertainties an"
-      },
-      {
-        "source_file": "META_10-K_2026-01-29.txt",
-        "chunk_id": "META_10-K_2026-01-29_chunk_0047",
-        "distance": 0.9190911054611206,
-        "text_preview": "y small portion of their overall advertising budget with us. Marketers will not continue to do business with us, or they will reduce the budgets they are willing to commit to us, if we do not deliver ads in an effective manner, if they do not believe that their investment in advertising with us will generate a competitive return relative to other alternatives, or if they are not satisfied for any other reason. We have implemented, and we will continue to implement, changes to our user data pract"
-      },
-      {
-        "source_file": "META_10-K_2025-01-30.txt",
-        "chunk_id": "META_10-K_2025-01-30_chunk_0250",
-        "distance": 0.9207482933998108,
-        "text_preview": "mized or aggregated third-party data. In addition, we are developing tools that enable marketers to share their data into our systems, as well as ad products that generate more valuable signals within our apps. More broadly, we also continue to innovate our advertising tools to help marketers prepare campaigns and connect with consumers, including developing growing formats such as Reels ads and our business messaging ad products. Across all of these efforts, we are making significant investment"
-      },
-      {
-        "source_file": "META_10-K_2026-01-29.txt",
-        "chunk_id": "META_10-K_2026-01-29_chunk_0006",
-        "distance": 0.9246500730514526,
-        "text_preview": "I, Item\u00a01A, \"Risk Factors\" in this Annual Report on Form 10-K. Moreover, we operate in a very competitive and rapidly changing environment. New risks emerge from time to time. It is not possible for our management to predict all risks, nor can we assess the impact of all factors on our business or the extent to which any factor, or combination of factors, may cause actual results to differ materially from those contained in any forward-looking statements we may make. In light of these risks, unc"
-      },
-      {
-        "source_file": "META_10-K_2026-01-29.txt",
-        "chunk_id": "META_10-K_2026-01-29_chunk_0068",
-        "distance": 0.9316952228546143,
-        "text_preview": " make significant changes as our understanding of the technological challenges and market landscape of AI, as well as our product ideas and designs, continue to evolve. As a result of these or other factors, our AI strategy and investments may not be successful in the foreseeable future, or at all, which could adversely affect our business, reputation, or financial results.\nWe make product and investment decisions that may not prioritize short-term financial results and may not produce the long-"
-      }
-    ]
-  },
-  {
-    "question": "What supply chain risks did NVIDIA mention?",
+    "question": "How have NVIDIA's AI-related opportunities and risks changed between 2024 and 2026 filings?",
     "ticker": "NVDA",
     "expected_keywords": [
-      "supply",
-      "suppliers",
-      "manufacturing",
-      "constraints"
+      "AI",
+      "opportunities",
+      "risks",
+      "2024",
+      "2026"
     ],
-    "matched_keywords": [
-      "supply",
-      "suppliers",
-      "manufacturing",
-      "constraints"
-    ],
-    "keyword_score": 1.0,
-    "answer_failed": false,
-    "retrieval_time_seconds": 0.30774497985839844,
+    "matched_keywords": [],
+    "keyword_score": 0.0,
+    "answer_failed": true,
+    "retrieval_time_seconds": 0.48589658737182617,
     "num_sources": 5,
-    "answer": "NVIDIA mentioned several supply chain risks, including:\n\n1. Dependency on third-party suppliers and their technology, which reduces control over product quantity, quality, manufacturing yields, and delivery schedules.\n2. Lack of guaranteed supply of wafers, components, and capacity.\n3. Decommitment by suppliers.\n4. Potential higher prices for wafers and components due to incorrect demand estimation.\n5. Geopolitical tensions in regions where they rely on suppliers and contract manufacturers, which could adversely impact supply continuity.\n6. Extended lead times due to supply constraints from natural disasters, pandemics, or other events.\n7. Increased complexity and execution risk from adding new vendors and integrating them into the supply chain.",
-    "sources": [
-      {
-        "source_file": "NVDA_10-K_2026-02-25.txt",
-        "chunk_id": "NVDA_10-K_2026-02-25_chunk_0061",
-        "distance": 0.6777464151382446,
-        "text_preview": "uage models;\n\u2022\nchanges that impact the ecosystem for the architectures underlying our products and technologies;\n\u2022\ngovernment actions or changes in governmental policies, such as export controls, increased restrictions on gaming usage, or tariffs;\n\u2022\nour customers\u2019 and partners\u2019 ability to secure capital and energy and to build complex datacenter infrastructure timely; and\n\u2022\nthe availability of third-party content on our platforms, such as GeForce NOW.\nThe availability of data centers, energy, an"
-      },
-      {
-        "source_file": "NVDA_10-K_2024-02-21.txt",
-        "chunk_id": "NVDA_10-K_2024-02-21_chunk_0149",
-        "distance": 0.6796504259109497,
-        "text_preview": "ote 17 of the Notes to the Consolidated Financial Statements in Part IV, Item 15 of this Annual Report on Form 10-K for additional information.\nHeadquartered in Santa Clara, California, NVIDIA was incorporated in California in April 1993 and reincorporated in Delaware in April 1998.\nRecent Developments, Future Objectives and Challenges\nDemand and Supply, Product Transitions, and New Products and Business Models\nDemand for our data center systems and products surged in fiscal year 2024. Entering "
-      },
-      {
-        "source_file": "NVDA_10-K_2024-02-21.txt",
-        "chunk_id": "NVDA_10-K_2024-02-21_chunk_0038",
-        "distance": 0.7496935129165649,
-        "text_preview": "ancy of our supply chain, which is currently concentrated in the Asia-Pacific region, new and existing export controls or changes to existing export controls could limit alternative manufacturing locations and negatively impact our business. Refer to \u201cItem 1A. Risk Factors \u2013 Risks Related to Regulatory, Legal, Our Stock and Other Matters\u201d for a discussion of this potential impact.\nCompliance with laws, rules, and regulations has not otherwise had a material effect upon our capital expenditures, "
-      },
-      {
-        "source_file": "NVDA_10-K_2025-02-26.txt",
-        "chunk_id": "NVDA_10-K_2025-02-26_chunk_0071",
-        "distance": 0.7566468715667725,
-        "text_preview": "il prices for our GPUs and reduce demand for our new GPUs. In general, our new products or previously sold products may be resold online or on the unauthorized \u201cgray market,\u201d which also makes demand forecasting difficult. Gray market products and reseller marketplaces compete with our new products and distribution channels. Our inability to accurately predict our demand that arises from new use cases may create volatility in our revenue.\nDependency on third-party suppliers and their technology t"
-      },
-      {
-        "source_file": "NVDA_10-K_2026-02-25.txt",
-        "chunk_id": "NVDA_10-K_2026-02-25_chunk_0062",
-        "distance": 0.7609842419624329,
-        "text_preview": "demand could become more pronounced or volatile in the future on both a global and regional basis. Extended lead times may occur if we experience other supply constraints caused by natural disasters, pandemics or other events. Geopolitical tensions in regions where we rely on suppliers, contract manufacturers, and assembly partners that are critical to our supply continuity, could have a material adverse impact on us. Publicly announced intentions by governments or other companies to purchase ou"
-      }
-    ]
-  },
-  {
-    "question": "What risks did NVIDIA mention regarding manufacturing capacity?",
-    "ticker": "NVDA",
-    "expected_keywords": [
-      "manufacturing",
-      "capacity",
-      "foundry",
-      "supply"
-    ],
-    "matched_keywords": [
-      "manufacturing",
-      "capacity",
-      "supply"
-    ],
-    "keyword_score": 0.75,
-    "answer_failed": false,
-    "retrieval_time_seconds": 0.35362792015075684,
-    "num_sources": 5,
-    "answer": "NVIDIA mentioned several risks regarding manufacturing capacity, including:\n\n1. **Complexity and Execution Risk**: The increased purchase volumes and the integration of new vendors into their supply chain may create more complexity and execution risk.\n\n2. **Supply Constraints**: They expect their next-generation products to be supply-constrained based on demand indications, which could lead to inventory provisions or impairments.\n\n3. **Geopolitical Tensions**: Geopolitical tensions in regions where they rely on suppliers could negatively impact their manufacturing capabilities.\n\n4. **Regulatory Challenges**: New and existing export controls could limit alternative manufacturing locations, potentially affecting their business.\n\n5. **Demand Estimation Challenges**: Challenges in estimating demand could become more pronounced or volatile, leading to extended lead times if supply constraints occur due to various events like natural disasters or pandemics. \n\nThese factors could collectively impact NVIDIA's ability to meet manufacturing capacity needs and affect their financial performance.",
-    "sources": [
-      {
-        "source_file": "NVDA_10-K_2026-02-25.txt",
-        "chunk_id": "NVDA_10-K_2026-02-25_chunk_0061",
-        "distance": 0.665592610836029,
-        "text_preview": "uage models;\n\u2022\nchanges that impact the ecosystem for the architectures underlying our products and technologies;\n\u2022\ngovernment actions or changes in governmental policies, such as export controls, increased restrictions on gaming usage, or tariffs;\n\u2022\nour customers\u2019 and partners\u2019 ability to secure capital and energy and to build complex datacenter infrastructure timely; and\n\u2022\nthe availability of third-party content on our platforms, such as GeForce NOW.\nThe availability of data centers, energy, an"
-      },
-      {
-        "source_file": "NVDA_10-K_2024-02-21.txt",
-        "chunk_id": "NVDA_10-K_2024-02-21_chunk_0149",
-        "distance": 0.6743931770324707,
-        "text_preview": "ote 17 of the Notes to the Consolidated Financial Statements in Part IV, Item 15 of this Annual Report on Form 10-K for additional information.\nHeadquartered in Santa Clara, California, NVIDIA was incorporated in California in April 1993 and reincorporated in Delaware in April 1998.\nRecent Developments, Future Objectives and Challenges\nDemand and Supply, Product Transitions, and New Products and Business Models\nDemand for our data center systems and products surged in fiscal year 2024. Entering "
-      },
-      {
-        "source_file": "NVDA_10-K_2024-02-21.txt",
-        "chunk_id": "NVDA_10-K_2024-02-21_chunk_0038",
-        "distance": 0.7273944616317749,
-        "text_preview": "ancy of our supply chain, which is currently concentrated in the Asia-Pacific region, new and existing export controls or changes to existing export controls could limit alternative manufacturing locations and negatively impact our business. Refer to \u201cItem 1A. Risk Factors \u2013 Risks Related to Regulatory, Legal, Our Stock and Other Matters\u201d for a discussion of this potential impact.\nCompliance with laws, rules, and regulations has not otherwise had a material effect upon our capital expenditures, "
-      },
-      {
-        "source_file": "NVDA_10-K_2024-02-21.txt",
-        "chunk_id": "NVDA_10-K_2024-02-21_chunk_0067",
-        "distance": 0.7413454055786133,
-        "text_preview": "e to channel pricing programs that we have implemented and may continue to implement, as a result of our overestimation of future demand, and we may need to continue these reductions. We have had to increase prices for certain of our products as a result of our suppliers\u2019 increase in prices, and we may need to continue to do so for other products in the future. We have also written down our inventory, incurred cancellation penalties, and recorded impairments and may have to do so in the future. "
-      },
-      {
-        "source_file": "NVDA_10-K_2025-02-26.txt",
-        "chunk_id": "NVDA_10-K_2025-02-26_chunk_0042",
-        "distance": 0.7578017711639404,
-        "text_preview": ", taxes, import and export requirements and tariffs, anti-corruption, business acquisitions, foreign exchange controls and cash repatriation restrictions, data privacy requirements, competition and antitrust, advertising, employment, product regulations, cybersecurity, environmental, health and safety requirements, the responsible use of AI, climate change, cryptocurrency, and consumer laws, could further increase our costs, impact our competitive position, and otherwise may have a material adve"
-      }
-    ]
-  },
-  {
-    "question": "What risks did NVIDIA mention regarding export controls?",
-    "ticker": "NVDA",
-    "expected_keywords": [
-      "export",
-      "controls",
-      "government",
-      "restrictions"
-    ],
-    "matched_keywords": [
-      "export",
-      "controls",
-      "government",
-      "restrictions"
-    ],
-    "keyword_score": 1.0,
-    "answer_failed": false,
-    "retrieval_time_seconds": 0.337965726852417,
-    "num_sources": 5,
-    "answer": "NVIDIA mentioned several risks regarding export controls, including:\n\n1. **Disproportionate Impact**: Export controls may have a disproportionate impact on NVIDIA, disadvantaging the company against competitors that sell chips outside the scope of such controls.\n\n2. **Customer Behavior**: These controls may encourage customers outside of China and other impacted regions to \"design-out\" certain U.S. semiconductors from their products to reduce compliance burdens and risks, which could harm NVIDIA's business.\n\n3. **Government Influence**: Export controls may lead overseas governments to request that customers purchase from competitors rather than NVIDIA, negatively affecting the company's market position and financial results.\n\n4. **Demand Impact**: Export controls could negatively impact demand for NVIDIA's products and services not only in China but also in other markets like Europe, Latin America, and Southeast Asia.\n\n5. **Investment Risks**: The risk of investing in U.S. advanced semiconductor products increases, as new products may be subject to unilateral export controls by the time they are ready for market, leading to excess inventory and purchase obligations.\n\n6. **Competitive Disadvantage**: Export controls targeting GPUs and semiconductors associated with AI could limit NVIDIA's ability to export technology, products, or services, creating a competitive disadvantage.\n\n7. **Operational Restrictions**: Such controls could negatively impact NVIDIA's manufacturing, testing, and warehousing options, further affecting its ability to serve demand abroad.",
-    "sources": [
-      {
-        "source_file": "NVDA_10-K_2026-02-25.txt",
-        "chunk_id": "NVDA_10-K_2026-02-25_chunk_0122",
-        "distance": 0.5217269659042358,
-        "text_preview": "connects, to limit the ability of downstream parties to create large clusters for frontier model training.\nExport controls have and are likely in the future to have a disproportionate impact on NVIDIA and may disadvantage us against certain of our competitors that sell chips that are outside the scope of such control. Export controls have already and may in the future encourage customers outside China and other impacted regions to \u201cdesign-out\u201d certain U.S. semiconductors from their products to r"
-      },
-      {
-        "source_file": "NVDA_10-K_2025-02-26.txt",
-        "chunk_id": "NVDA_10-K_2025-02-26_chunk_0162",
-        "distance": 0.5514645576477051,
-        "text_preview": "day delayed compliance period, the IFR will, unless modified, impose a worldwide licensing requirement on all products classified under Export Control Classification Numbers, or ECCNs, 3A090.a, 4A090.a, or corresponding .z ECCNs, including all related software and technology. Any system that incorporates one or more of the covered integrated circuits, or ICs, (including but not limited to NVIDIA DGX, HGX, and MGX systems) will be covered by the new licensing requirement. The licensing requiremen"
-      },
-      {
-        "source_file": "NVDA_10-K_2026-02-25.txt",
-        "chunk_id": "NVDA_10-K_2026-02-25_chunk_0110",
-        "distance": 0.5527887344360352,
-        "text_preview": "GPUs and related products, are increasingly the focus of export control restrictions proposed by stakeholders in the U.S. and its allies. The United States has imposed unilateral worldwide controls restricting GPUs and associated products, and it is likely that additional unilateral or multilateral controls will be adopted. Such controls have been and may again be very broad in scope and application, prohibit us from exporting our products to any or all customers in one or more markets, and coul"
-      },
-      {
-        "source_file": "NVDA_10-K_2025-02-26.txt",
-        "chunk_id": "NVDA_10-K_2025-02-26_chunk_0125",
-        "distance": 0.5672382116317749,
-        "text_preview": " USG may also impose export controls on our networking products, such as high-speed network interconnects, to limit the ability of downstream parties to create large clusters for frontier model training. Any new control that impacts a wider range of our products would likely have a disproportionate impact on NVIDIA and may disadvantage us against certain of our competitors that sell chips that are outside the scope of such control. Excessive or shifting export controls have already and may in th"
-      },
-      {
-        "source_file": "NVDA_10-K_2024-02-21.txt",
-        "chunk_id": "NVDA_10-K_2024-02-21_chunk_0120",
-        "distance": 0.596211314201355,
-        "text_preview": "shifting export controls have already and may in the future encourage customers outside China and other impacted regions to \u201cdesign-out\u201d certain U.S. semiconductors from their products to reduce the compliance burden and risk, and to ensure that they are able to serve markets worldwide. Excessive or shifting export controls have already encouraged and may in the future encourage overseas governments to request that our customers purchase from our competitors rather than NVIDIA or other U.S. firm"
-      }
-    ]
-  },
-  {
-    "question": "What risks did NVIDIA mention regarding competition?",
-    "ticker": "NVDA",
-    "expected_keywords": [
-      "competition",
-      "competitors",
-      "market",
-      "products"
-    ],
-    "matched_keywords": [
-      "competition",
-      "competitors",
-      "market",
-      "products"
-    ],
-    "keyword_score": 1.0,
-    "answer_failed": false,
-    "retrieval_time_seconds": 0.3411579132080078,
-    "num_sources": 5,
-    "answer": "NVIDIA mentioned several risks regarding competition, including:\n\n1. Increased competition from both existing competitors and new market entrants, which may offer lower-priced products or products with better performance or additional features.\n2. The possibility of new competitors or alliances among competitors emerging and acquiring significant market share.\n3. Competition from companies that provide GPUs, CPUs, DPUs, and other accelerated AI computing processor products, as well as from large cloud services companies that design their own hardware and software incorporating accelerated or AI computing functionality.\n4. Some competitors may have greater marketing, financial, distribution, and manufacturing resources, allowing them to adapt more effectively to customer or technological changes.\n5. An increasingly competitive environment is expected in the future, which could adversely impact NVIDIA's market share and financial results.",
+    "answer": "I do not know.",
     "sources": [
       {
         "source_file": "NVDA_10-K_2025-02-26.txt",
         "chunk_id": "NVDA_10-K_2025-02-26_chunk_0108",
-        "distance": 0.6307186484336853,
+        "distance": 0.691680371761322,
         "text_preview": "risks. Our position in markets relating to AI has led to increased interest in our business from regulators worldwide, including the European Union, the United States, the United Kingdom, South Korea and China. For example, the French Competition Authority collected information from us regarding our business and competition in the graphics card and cloud service provider market as part of an ongoing inquiry into competition in those markets. We have also received, and continue to receive, broad "
       },
       {
-        "source_file": "NVDA_10-K_2024-02-21.txt",
-        "chunk_id": "NVDA_10-K_2024-02-21_chunk_0057",
-        "distance": 0.7092702984809875,
-        "text_preview": "wins in subsequent generations. We cannot ensure that the products and technologies we bring to market will provide value to our customers and partners. If we fail any of these key success criteria, our financial results may be harmed.\nWe have begun offering enterprise customers NVIDIA DGX Cloud services directly and through our network of partners, which include cloud-based infrastructure, software and services for training and deploying AI models, and NVIDIA AI Foundations for customizable pre"
-      },
-      {
-        "source_file": "NVDA_10-K_2025-02-26.txt",
-        "chunk_id": "NVDA_10-K_2025-02-26_chunk_0034",
-        "distance": 0.7211506366729736,
-        "text_preview": "rease from both existing competitors and new market entrants with products that may be lower priced than ours or may provide better performance or additional features not provided by our products. In addition, it is possible that new competitors or alliances among competitors could emerge and acquire significant market share.\nA significant source of competition comes from companies that provide or intend to provide GPUs, CPUs, DPUs, embedded SoCs, and other accelerated, AI computing processor pr"
-      },
-      {
         "source_file": "NVDA_10-K_2026-02-25.txt",
-        "chunk_id": "NVDA_10-K_2026-02-25_chunk_0105",
-        "distance": 0.7267895936965942,
-        "text_preview": "forcement, could lead to materially greater compliance and other costs, and/or further restrictions on our ability to manufacture and supply our products and operate our business. For example,\n24\nTable of Contents\nwe may face increased compliance costs as a result of changes or increases in antitrust legislation, regulation, administrative rule making, increased focus from regulators on cybersecurity vulnerabilities and risks. Our position in markets relating to AI has led to increased interest "
+        "chunk_id": "NVDA_10-K_2026-02-25_chunk_0154",
+        "distance": 0.7045910358428955,
+        "text_preview": "hics and the scale of the gaming market, NVIDIA has leveraged its GPU architecture to create platforms for scientific computing, AI, data science, autonomous vehicles, robotics, and digital twin applications. NVIDIA is now a data center scale AI infrastructure company reshaping all industries.\nOur two operating segments are \"Compute & Networking\" and \"Graphics.\" Refer to Note 16 of the Notes to the Consolidated Financial Statements in Part IV, Item 15 of this Annual Report on Form 10-K for addit"
+      },
+      {
+        "source_file": "NVDA_10-K_2024-02-21.txt",
+        "chunk_id": "NVDA_10-K_2024-02-21_chunk_0159",
+        "distance": 0.7477176189422607,
+        "text_preview": "other AI workloads. We introduced NVIDIA DGX Cloud and AI Foundations to help businesses create and operate custom large language models and generative AI models. As AV algorithms move to video transformers, and more cars are equipped with cameras, we expect NVIDIA\u2019s automotive data center processing demand to grow significantly. We estimate that in fiscal year 2024, approximately 40% of Data Center revenue was for AI inference. In the fourth quarter of fiscal year 2024, large cloud providers re"
+      },
+      {
+        "source_file": "NVDA_10-K_2024-02-21.txt",
+        "chunk_id": "NVDA_10-K_2024-02-21_chunk_0149",
+        "distance": 0.7555461525917053,
+        "text_preview": "ote 17 of the Notes to the Consolidated Financial Statements in Part IV, Item 15 of this Annual Report on Form 10-K for additional information.\nHeadquartered in Santa Clara, California, NVIDIA was incorporated in California in April 1993 and reincorporated in Delaware in April 1998.\nRecent Developments, Future Objectives and Challenges\nDemand and Supply, Product Transitions, and New Products and Business Models\nDemand for our data center systems and products surged in fiscal year 2024. Entering "
       },
       {
         "source_file": "NVDA_10-K_2025-02-26.txt",
-        "chunk_id": "NVDA_10-K_2025-02-26_chunk_0042",
-        "distance": 0.7403603792190552,
-        "text_preview": ", taxes, import and export requirements and tariffs, anti-corruption, business acquisitions, foreign exchange controls and cash repatriation restrictions, data privacy requirements, competition and antitrust, advertising, employment, product regulations, cybersecurity, environmental, health and safety requirements, the responsible use of AI, climate change, cryptocurrency, and consumer laws, could further increase our costs, impact our competitive position, and otherwise may have a material adve"
+        "chunk_id": "NVDA_10-K_2025-02-26_chunk_0156",
+        "distance": 0.7631168365478516,
+        "text_preview": "d Our Businesses\nNVIDIA pioneered accelerated computing to help solve the most challenging computational problems. Since our original focus on PC graphics, we have expanded to several other large and important computationally intensive fields. Fueled by the sustained demand for exceptional 3D graphics and the scale of the gaming market, NVIDIA has leveraged its GPU architecture to create platforms for scientific computing, AI, data science, AV, robotics, and digital twin applications.\nOur two op"
       }
     ]
   },
   {
-    "question": "What risks did NVIDIA mention regarding customer concentration?",
-    "ticker": "NVDA",
+    "question": "What common risks are mentioned across Apple, Microsoft, Meta, Amazon, and NVIDIA?",
+    "ticker": null,
     "expected_keywords": [
-      "customer",
-      "concentration",
-      "revenue",
-      "demand"
+      "cybersecurity",
+      "competition",
+      "regulation",
+      "supply chain"
     ],
     "matched_keywords": [
-      "customer",
-      "revenue"
+      "cybersecurity",
+      "competition",
+      "regulation"
+    ],
+    "keyword_score": 0.75,
+    "answer_failed": false,
+    "retrieval_time_seconds": 0.42384934425354004,
+    "num_sources": 5,
+    "answer": "The common risks mentioned across Apple, Microsoft, Meta, Amazon, and NVIDIA include:\n\n1. **Regulatory Scrutiny**: All companies face increased interest and scrutiny from regulators regarding their business practices, particularly in relation to competition and technology, including AI.\n\n2. **Cybersecurity Threats**: There is a heightened risk of cyberattacks, which can lead to data breaches and damage to reputation. Companies are at risk of being targeted due to the value of the confidential information they manage.\n\n3. **Market Competition**: The technology market is highly competitive, with rapid changes in consumer preferences and the introduction of new products and services by competitors.\n\n4. **Economic and Geopolitical Factors**: Global macroeconomic conditions and geopolitical tensions can impact demand for products and services, affecting overall business performance.\n\n5. **Legal and Compliance Risks**: Companies may face legal claims or enforcement actions if their products or services do not comply with regulations or if they cause harm.\n\nThese risks can lead to increased costs, damage to reputation, and adverse effects on business operations.",
+    "sources": [
+      {
+        "source_file": "NVDA_10-K_2025-02-26.txt",
+        "chunk_id": "NVDA_10-K_2025-02-26_chunk_0108",
+        "distance": 0.8821216821670532,
+        "text_preview": "risks. Our position in markets relating to AI has led to increased interest in our business from regulators worldwide, including the European Union, the United States, the United Kingdom, South Korea and China. For example, the French Competition Authority collected information from us regarding our business and competition in the graphics card and cloud service provider market as part of an ongoing inquiry into competition in those markets. We have also received, and continue to receive, broad "
+      },
+      {
+        "source_file": "MSFT_10-K_2025-07-30.txt",
+        "chunk_id": "MSFT_10-K_2025-07-30_chunk_0118",
+        "distance": 0.8934855461120605,
+        "text_preview": "conceive new products, new technologies, or new ideas that can further transform the industry and our business. At Microsoft, we push the boundaries of what is possible through a broad range of research and development activities that seek to identify and address the changing demands of customers and users, industry trends, and competitive forces.\nMicrosoft and OpenAI maintain a long-term strategic partnership originally established in 2019. Microsoft is a major investor in OpenAI, and the compa"
+      },
+      {
+        "source_file": "MSFT_10-K_2024-07-30.txt",
+        "chunk_id": "MSFT_10-K_2024-07-30_chunk_0042",
+        "distance": 0.9088371396064758,
+        "text_preview": "ogle, and Microsoft Defender for Endpoint competes with CrowdStrike on endpoint security solutions. We believe Windows competes effectively by giving customers choice, value, flexibility, security, an easy-to-use interface, and compatibility with a broad range of hardware and software applications, including those that enable productivity.\nDevices face competition from various computer, tablet, and hardware manufacturers who offer a unique combination of high-quality industrial design and innova"
+      },
+      {
+        "source_file": "AAPL_10-K_2025-10-31.txt",
+        "chunk_id": "AAPL_10-K_2025-10-31_chunk_0051",
+        "distance": 0.9129550457000732,
+        "text_preview": "stock price, damage commercial relationships, and expose the Company to litigation or government investigations, potentially resulting in penalties, fines or judgments. Globally, attacks are expected to continue accelerating in both frequency and sophistication with increasing use by actors of tools and techniques that are designed to circumvent controls, avoid detection, and remove or obfuscate forensic evidence, all of which hinders the Company\u2019s ability to identify, investigate and recover fr"
+      },
+      {
+        "source_file": "MSFT_10-K_2024-07-30.txt",
+        "chunk_id": "MSFT_10-K_2024-07-30_chunk_0092",
+        "distance": 0.914422869682312,
+        "text_preview": "n may have multiple layers of hardware, sensors, processors, software, and firmware, several of which we may not develop or control, and may have limited ability to be updated or patched. Further, customers control our products and services, including our AI products, within their environments, and may deploy them in high-risk scenarios or utilize them inappropriately. As a result, our products and services may increasingly affect personal health and safety. Our products may also collect large a"
+      }
+    ]
+  },
+  {
+    "question": "What risks did Tesla mention regarding cryptocurrency mining?",
+    "ticker": "TSLA",
+    "expected_keywords": [
+      "I do not know"
+    ],
+    "matched_keywords": [
+      "I do not know"
+    ],
+    "keyword_score": 1.0,
+    "answer_failed": true,
+    "retrieval_time_seconds": 0.4030125141143799,
+    "num_sources": 5,
+    "answer": "I do not know.",
+    "sources": [
+      {
+        "source_file": "TSLA_10-K_2025-01-30.txt",
+        "chunk_id": "TSLA_10-K_2025-01-30_chunk_0048",
+        "distance": 0.9305136799812317,
+        "text_preview": "and other information are also made available, free of charge, on our investor relations website at\nir.tesla.com\nas soon as reasonably practicable after we electronically file or furnish such information with the SEC. The information posted on our website is not incorporated by reference into this Annual Report on Form 10-K.\nITEM 1A. RISK FACTORS\nYou should carefully consider the risks described below together with the other information set forth in this report, which could materially affect our"
+      },
+      {
+        "source_file": "TSLA_10-K_2024-01-29.txt",
+        "chunk_id": "TSLA_10-K_2024-01-29_chunk_0290",
+        "distance": 0.939313530921936,
+        "text_preview": "such as operations, technology (e.g., vehicle functionality, Autopilot and FSD Capability), compliance, finance, data privacy, and other matters related to Tesla\u2019s business, its personnel, and related parties. We routinely cooperate with such formal and informal requests for information, investigations, and other inquiries. To our knowledge no government agency in any ongoing investigation has concluded that any wrongdoing occurred. We cannot predict the outcome or impact of any ongoing matters."
+      },
+      {
+        "source_file": "TSLA_10-K_2024-01-29.txt",
+        "chunk_id": "TSLA_10-K_2024-01-29_chunk_0067",
+        "distance": 0.9582184553146362,
+        "text_preview": "ys we may experience in scaling manufacturing, delivery and service operations to meet demand; competition and uncertainty regarding the future of electric vehicles or our other products and services; our quarterly production and sales performance compared with market expectations; and other factors including those over which we have no control. In particular, Tesla\u2019s products, business, results of operations, and statements and actions of Tesla and its management are subject to significant amou"
+      },
+      {
+        "source_file": "TSLA_10-K_2025-01-30.txt",
+        "chunk_id": "TSLA_10-K_2025-01-30_chunk_0283",
+        "distance": 0.9590676426887512,
+        "text_preview": "prospects, cash flows, financial position or brand.\nWe are also subject to various other legal proceedings, risks and claims that arise from the normal course of business activities. For example, during the second quarter of 2023, a foreign news outlet reported that it obtained certain misappropriated data including, purportedly non-public Tesla business and personal information. Tesla has made notifications to potentially affected individuals (current and former employees) and regulatory author"
+      },
+      {
+        "source_file": "TSLA_10-K_2026-01-29.txt",
+        "chunk_id": "TSLA_10-K_2026-01-29_chunk_0113",
+        "distance": 0.9591019153594971,
+        "text_preview": "o decline.\nCertain banking institutions have in the past made extensions of credit to Elon Musk, our Chief Executive Officer that were secured by pledges of our common stock. If Mr. Musk were to choose to partially secure any loans with pledges of Tesla common stock that he owns, and the price of our common stock were to decline substantially, Mr. Musk may be forced by one or more of the banking institutions to sell shares of Tesla common stock to satisfy his loan obligations if he could not do "
+      }
+    ]
+  },
+  {
+    "question": "Which company appears most dependent on a small number of customers?",
+    "ticker": null,
+    "expected_keywords": [
+      "customer concentration",
+      "revenue",
+      "customers",
+      "dependence"
+    ],
+    "matched_keywords": [
+      "revenue",
+      "customers"
     ],
     "keyword_score": 0.5,
     "answer_failed": false,
-    "retrieval_time_seconds": 0.3518643379211426,
+    "retrieval_time_seconds": 0.36123180389404297,
     "num_sources": 5,
-    "answer": "NVIDIA mentioned that their revenue is concentrated among a limited number of direct and indirect customers, and this trend may continue. For fiscal year 2026, sales to one direct customer represented 22% of total revenue, and sales to another direct customer represented 14% of total revenue. This indicates a significant reliance on a few customers for a large portion of their revenue, which poses a risk.",
+    "answer": "The company that appears most dependent on a small number of customers is NVIDIA (NVDA). For fiscal year 2026, sales to one direct customer represented 22% of total revenue and sales to another direct customer represented 14% of total revenue.",
     "sources": [
       {
-        "source_file": "NVDA_10-K_2025-02-26.txt",
-        "chunk_id": "NVDA_10-K_2025-02-26_chunk_0176",
-        "distance": 0.6812423467636108,
-        "text_preview": "ss\n\u2013 The year over year increase was due to an increase in stock-based compensation expense reflecting employee growth and compensation increases.\nConcentration of Revenue\nWe refer to customers who purchase products directly from NVIDIA as direct customers, such as AIBs, distributors, ODMs, OEMs, and system integrators. We have certain customers that may purchase products directly from NVIDIA and may use either internal resources or third-party system integrators to complete their build. We also"
+        "source_file": "CRM_10-K_2025-03-05.txt",
+        "chunk_id": "CRM_10-K_2025-03-05_chunk_0029",
+        "distance": 1.00071120262146,
+        "text_preview": " suppliers of traditional business intelligence and data preparation products, integration software vendors, marketing vendors, e-commerce solutions vendors, or AI software and service vendors;\n\u2022\nproductivity tool and email providers, unified communications providers and consumer application companies that have entered the business software market; and\n\u2022\ntraditional platform development environment companies and cloud computing development platform companies who may develop toolsets and products"
+      },
+      {
+        "source_file": "CRM_10-K_2024-03-06.txt",
+        "chunk_id": "CRM_10-K_2024-03-06_chunk_0030",
+        "distance": 1.051558494567871,
+        "text_preview": "ications to be delivered rapidly and reliably to locations worldwide and provides our customers autonomy and control over data residency.\nOur technology and product efforts are focused on improving and enhancing the features, functionality, performance, availability and security of our existing service offerings, as well as developing new features, functionality and services. We also remain focused on integrating businesses, services and technologies from acquisitions. Performance, functional de"
+      },
+      {
+        "source_file": "CRM_10-K_2024-03-06.txt",
+        "chunk_id": "CRM_10-K_2024-03-06_chunk_0031",
+        "distance": 1.060366153717041,
+        "text_preview": "\nTable of Contents\n\u2022\nsoftware companies that provide their product or service free of charge as a single product or when bundled with other offerings, or only charge a premium for advanced features and functionality, as well as companies that offer solutions that are sold without a direct sales organization;\n\u2022\nvendors who offer software tailored to specific services, industries or market segments, as opposed to our full suite of service offerings including suppliers of traditional business intel"
       },
       {
         "source_file": "NVDA_10-K_2026-02-25.txt",
-        "chunk_id": "NVDA_10-K_2026-02-25_chunk_0169",
-        "distance": 0.6886595487594604,
-        "text_preview": "00 systems and the growth of Ethernet and InfiniBand platforms.\nGraphics revenue\n\u2013 The year over year increase was driven by sales of our Blackwell architecture.\nReportable segment operating income\n\u2013 The year over year increase in Compute & Networking segment operating income was driven by growth in revenue, partially offset by a $4.5 billion charge associated with H20 excess inventory and purchase obligations in the first quarter of fiscal year 2026. The year over year increase in Graphics segm"
+        "chunk_id": "NVDA_10-K_2026-02-25_chunk_0096",
+        "distance": 1.0631802082061768,
+        "text_preview": "se challenges have impacted our results of operations and may continue to do so in the future.\nWe receive a significant amount of our revenue from a limited number of partners and distributors and we have a concentration of sales to customers who purchase directly or indirectly from us, and our revenue could be adversely affected if we lose or are prevented from selling to any of these customers.\nWe have experienced periods where we receive a significant amount of our revenue from a limited numb"
       },
       {
-        "source_file": "NVDA_10-K_2026-02-25.txt",
-        "chunk_id": "NVDA_10-K_2026-02-25_chunk_0271",
-        "distance": 0.7486468553543091,
-        "text_preview": "e. Prior period information has been recast to reflect this change.\n(2)\nIn fiscal year 2026, we estimate\n76\n% of Data Center revenue from Taiwan-headquartered customers was attributed to end customers based in the United States and Europe.\nRevenue from sales to customers headquartered outside of the United States accounted for\n31\n%,\n41\n%, and\n48\n% of total revenue for fiscal years\u00a02026, 2025, and 2024, respectively. The increase in revenue to the United States for fiscal years 2026 and 2025 was "
-      },
-      {
-        "source_file": "NVDA_10-K_2025-02-26.txt",
-        "chunk_id": "NVDA_10-K_2025-02-26_chunk_0249",
-        "distance": 0.7988917231559753,
-        "text_preview": "es\nNotes to the Consolidated Financial Statements\n(Continued)\nAdjustments to the carrying value of our non-marketable equity securities during fiscal years 2025 and 2024 were as follows:\nYear Ended\nJan 26, 2025\nJan 28, 2024\n(In millions)\nBalance at beginning of period\n$\n1,321\n$\n288\nAdjustments related to non-marketable equity securities:\nNet additions\n1,309\n859\nUnrealized gains\n816\n194\nImpairments and unrealized losses\n(\n59\n)\n(\n20\n)\nBalance at end of period\n$\n3,387\n$\n1,321\nNon-marketable equity "
-      },
-      {
-        "source_file": "NVDA_10-K_2025-02-26.txt",
-        "chunk_id": "NVDA_10-K_2025-02-26_chunk_0175",
-        "distance": 0.8018125295639038,
-        "text_preview": "0,922\n$\n69,575\n114\n%\nOperating Income by Reportable Segments\nYear Ended\nJan 26, 2025\nJan 28, 2024\n$\nChange\n%\nChange\n($ in millions)\nCompute & Networking\n$\n82,875\n$\n32,016\n$\n50,859\n159\n%\nGraphics\n5,085\n5,846\n(761)\n(13)\n%\nAll Other\n(6,507)\n(4,890)\n(1,617)\n33\n%\nTotal\n$\n81,453\n$\n32,972\n$\n48,481\n147\n%\nCompute & Networking revenue\n\u2013 The year over year increase was due to strong demand for our accelerated computing and AI solutions. Revenue from Data Center computing grew 162% driven primarily by deman"
+        "source_file": "CRM_10-K_2026-03-02.txt",
+        "chunk_id": "CRM_10-K_2026-03-02_chunk_0032",
+        "distance": 1.0772616863250732,
+        "text_preview": "productivity tool and email providers, unified communications providers and consumer application companies that have entered the business software market; and\n8\nTable of Contents\n\u2022\ntraditional platform development environment companies and cloud computing development platform companies who may develop toolsets and products that allow customers to build new applications, including AI augmented applications, that run on the customers\u2019 current infrastructure or as hosted services, as well as would-"
       }
     ]
   },
   {
-    "question": "What risks did Amazon mention regarding fulfillment operations?",
-    "ticker": "AMZN",
+    "question": "Compare cloud-related risks discussed by Microsoft, Amazon, and Oracle.",
+    "ticker": null,
     "expected_keywords": [
-      "fulfillment",
-      "operations",
-      "logistics",
-      "costs"
-    ],
-    "matched_keywords": [
-      "fulfillment",
-      "operations",
-      "costs"
-    ],
-    "keyword_score": 0.75,
-    "answer_failed": false,
-    "retrieval_time_seconds": 0.46033811569213867,
-    "num_sources": 5,
-    "answer": "Amazon mentioned several risks regarding fulfillment operations, including:\n\n1. Failures to adequately predict customer demand and consumer spending patterns, which can lead to excess or insufficient fulfillment capacity, service interruptions, increased costs, and impairment charges.\n2. The complexity of operating fulfillment and data center networks increases as they expand, making effective operation more challenging.\n3. Inability to optimize inventory management or staffing, which can increase net shipping costs and reduce efficiency.\n4. Regional labor market constraints that affect productivity and make it difficult to hire, train, and deploy sufficient staff.\n5. Challenges in maintaining inventory for other companies, which complicates tracking and fulfillment operations.\n6. Reliance on a limited number of shipping companies, where performance issues or inability to negotiate acceptable terms can negatively impact operations and customer experience.\n7. Potential disruptions from natural or human-caused disasters, including public health crises, that could affect inbound inventory and shipping of completed orders.",
-    "sources": [
-      {
-        "source_file": "AMZN_10-K_2024-02-02.txt",
-        "chunk_id": "AMZN_10-K_2024-02-02_chunk_0071",
-        "distance": 0.7745711803436279,
-        "text_preview": "n global economic conditions and customer demand and spending, inflation, interest rates, regional labor market constraints, world events, the rate of growth of the internet, online commerce, cloud services, and new and emerging technologies, the amount that Amazon.com invests in new business opportunities and the timing of those investments, the mix of products and services sold to customers, the mix of net sales derived from products as compared with services, the extent to which we owe income"
-      },
-      {
-        "source_file": "AMZN_10-K_2026-02-06.txt",
-        "chunk_id": "AMZN_10-K_2026-02-06_chunk_0037",
-        "distance": 0.7982175350189209,
-        "text_preview": "or our products and services as a result of changes in customer behavior; increased compliance costs due to more extensive and global regulations and third-party requirements; and reputational damage resulting from perceptions of our environmental impact.\nWe Face Risks Related to Successfully Optimizing and Operating Our Fulfillment Network and Data Centers\nFailures to adequately predict customer demand and consumer spending patterns or otherwise optimize and operate our fulfillment network and "
-      },
-      {
-        "source_file": "AMZN_10-K_2025-02-07.txt",
-        "chunk_id": "AMZN_10-K_2025-02-07_chunk_0036",
-        "distance": 0.812351405620575,
-        "text_preview": " and services as a result of changes in customer behavior; increased compliance costs due to more extensive and global regulations and third-party requirements; and reputational damage resulting from perceptions of our environmental impact.\nWe Face Risks Related to Successfully Optimizing and Operating Our Fulfillment Network and Data Centers\nFailures to adequately predict customer demand and consumer spending patterns or otherwise optimize and operate our fulfillment network and data centers su"
-      },
-      {
-        "source_file": "AMZN_10-K_2024-02-02.txt",
-        "chunk_id": "AMZN_10-K_2024-02-02_chunk_0037",
-        "distance": 0.8391301035881042,
-        "text_preview": "etwork is affected by regional labor market constraints, which increase payroll costs and make it difficult to hire, train, and deploy a sufficient number of people to operate our fulfillment network as efficiently as we would like.\nUnder some of our commercial agreements, we maintain the inventory of other companies, thereby increasing the complexity of tracking inventory and operating our fulfillment network. Our failure to adequately predict seller demand for storage or to properly handle suc"
-      },
-      {
-        "source_file": "AMZN_10-K_2024-02-02.txt",
-        "chunk_id": "AMZN_10-K_2024-02-02_chunk_0036",
-        "distance": 0.8400909900665283,
-        "text_preview": "act.\nWe Face Risks Related to Successfully Optimizing and Operating Our Fulfillment Network and Data Centers\nFailures to adequately predict customer demand and consumer spending patterns or otherwise optimize and operate our fulfillment network and data centers successfully from time to time result in excess or insufficient fulfillment or data center capacity, service interruptions, increased costs, and impairment charges, any of which could materially harm our business. As we continue to add fu"
-      }
-    ]
-  },
-  {
-    "question": "What risks did Amazon mention regarding competition?",
-    "ticker": "AMZN",
-    "expected_keywords": [
-      "competition",
-      "competitors",
-      "pricing",
-      "customers"
-    ],
-    "matched_keywords": [
-      "competition",
-      "competitors",
-      "pricing",
-      "customers"
-    ],
-    "keyword_score": 1.0,
-    "answer_failed": false,
-    "retrieval_time_seconds": 0.3531320095062256,
-    "num_sources": 5,
-    "answer": "Amazon mentioned several risks regarding competition, including:\n\n1. Intense competition across various industries such as physical retail, e-commerce, web services, and more.\n2. Competitors may have greater resources, longer histories, more customers, and better brand recognition, especially in new products and geographic regions.\n3. Competitors can secure better terms from vendors, adopt aggressive pricing strategies, and allocate more resources to technology, infrastructure, fulfillment, and marketing.\n4. The competition is intensifying due to new business models, well-funded new entrants, and alliances among competitors.\n5. The development of new technologies, including artificial intelligence and machine learning, is increasing competition.\n\nThese factors could adversely affect Amazon's business operations and market position.",
-    "sources": [
-      {
-        "source_file": "AMZN_10-K_2024-02-02.txt",
-        "chunk_id": "AMZN_10-K_2024-02-02_chunk_0056",
-        "distance": 0.74891197681427,
-        "text_preview": "en investigations based on claims that aspects of our operations infringe competition rules, including aspects of Amazon\u2019s operation of its stores including its fulfillment network, Amazon\u2019s acquisitions, and certain aspects of AWS\u2019s offering of cloud services. We strongly dispute these claims and intend to defend ourselves vigorously in these investigations. Similarly, we face investigations under a growing patchwork of laws and regulations governing the collection, use, and disclosure of data,"
-      },
-      {
-        "source_file": "AMZN_10-K_2025-02-07.txt",
-        "chunk_id": "AMZN_10-K_2025-02-07_chunk_0017",
-        "distance": 0.7500953078269958,
-        "text_preview": "cluding third-party sellers, which could indirectly have a material adverse effect on us.\nBusiness and Industry Risks\nWe Face Intense Competition\nOur businesses are rapidly evolving and intensely competitive, and we have many competitors across geographies, including cross-border competition, and in different industries, including physical, e-commerce, and omnichannel retail, e-commerce services, web and infrastructure computing services, electronic devices, digital content, advertising, grocery"
-      },
-      {
-        "source_file": "AMZN_10-K_2024-02-02.txt",
-        "chunk_id": "AMZN_10-K_2024-02-02_chunk_0071",
-        "distance": 0.7637863159179688,
-        "text_preview": "n global economic conditions and customer demand and spending, inflation, interest rates, regional labor market constraints, world events, the rate of growth of the internet, online commerce, cloud services, and new and emerging technologies, the amount that Amazon.com invests in new business opportunities and the timing of those investments, the mix of products and services sold to customers, the mix of net sales derived from products as compared with services, the extent to which we owe income"
-      },
-      {
-        "source_file": "AMZN_10-K_2024-02-02.txt",
-        "chunk_id": "AMZN_10-K_2024-02-02_chunk_0017",
-        "distance": 0.7742249965667725,
-        "text_preview": "omers, including third-party sellers, which could indirectly have a material adverse effect on us.\nBusiness and Industry Risks\nWe Face Intense Competition\nOur businesses are rapidly evolving and intensely competitive, and we have many competitors across geographies, including cross-border competition, and in different industries, including physical, e-commerce, and omnichannel retail, e-commerce services, web and infrastructure computing services, electronic devices, digital content, advertising"
-      },
-      {
-        "source_file": "AMZN_10-K_2026-02-06.txt",
-        "chunk_id": "AMZN_10-K_2026-02-06_chunk_0017",
-        "distance": 0.793974757194519,
-        "text_preview": "l Condition and Results of Operations,\u201d and in the risk factors below, global economic and geopolitical conditions and additional or unforeseen circumstances, developments, or events may give rise to or amplify many of the risks discussed below. Many of the risks discussed below also impact our customers, including third-party sellers, which could indirectly have a material adverse effect on us. The disclosures in this section reflect our beliefs and opinions as to factors that could materially "
-      }
-    ]
-  },
-  {
-    "question": "What cybersecurity risks did Amazon discuss?",
-    "ticker": "AMZN",
-    "expected_keywords": [
+      "cloud",
+      "infrastructure",
       "security",
-      "cyber",
-      "data",
-      "breach"
-    ],
-    "matched_keywords": [
-      "security",
-      "cyber",
-      "data"
-    ],
-    "keyword_score": 0.75,
-    "answer_failed": false,
-    "retrieval_time_seconds": 0.23503875732421875,
-    "num_sources": 5,
-    "answer": "Amazon discussed cybersecurity risks related to data loss, theft, misuse, unauthorized access, and other security incidents affecting confidential, proprietary, and personal information. They also highlighted risks associated with third-party technology and systems, including those used for encryption and authentication, employee email, content delivery, and back-office support. Their risk management process includes application security assessments, vulnerability management, penetration testing, security audits, and ongoing risk assessments. Additionally, they maintain incident response plans and require employees to undergo annual data protection and cybersecurity training.",
-    "sources": [
-      {
-        "source_file": "AMZN_10-K_2024-02-02.txt",
-        "chunk_id": "AMZN_10-K_2024-02-02_chunk_0066",
-        "distance": 0.7140694856643677,
-        "text_preview": "a third-party vendor or customer. Additionally, we use processes to oversee and identify material risks from cybersecurity threats associated with our use of third-party technology and systems, including: technology and systems we use for encryption and authentication; employee email; content delivery to customers; back-office support; and other functions.\nAs part of our risk management process, we conduct application security assessments, vulnerability management, penetration testing, security "
-      },
-      {
-        "source_file": "AMZN_10-K_2025-02-07.txt",
-        "chunk_id": "AMZN_10-K_2025-02-07_chunk_0067",
-        "distance": 0.7204722762107849,
-        "text_preview": " and compliance programs annually.\nWe have a unified and centrally-coordinated team, led by our\nchief security officer\n, that is responsible for implementing and maintaining centralized cybersecurity and data protection practices at Amazon in close coordination with senior leadership and other teams across Amazon.\nReporting to our chief security officer are a number of experienced chief information security officers responsible for various parts of our business, including AWS, each of whom is su"
-      },
-      {
-        "source_file": "AMZN_10-K_2026-02-06.txt",
-        "chunk_id": "AMZN_10-K_2026-02-06_chunk_0068",
-        "distance": 0.7318214178085327,
-        "text_preview": "rt; and other functions\n.\nAs part of our risk management process, we conduct application security assessments, vulnerability management, penetration testing, security audits, and ongoing risk assessments. We also maintain a variety of incident response plans that are utilized when incidents are detected. We require employees with access to information systems, including all corporate employees, to undertake data protection and cybersecurity training and compliance programs annually.\nWe have a un"
-      },
-      {
-        "source_file": "AMZN_10-K_2025-02-07.txt",
-        "chunk_id": "AMZN_10-K_2025-02-07_chunk_0066",
-        "distance": 0.7756161689758301,
-        "text_preview": "tect, or mitigate data loss, theft, misuse, unauthorized access, or other security incidents or vulnerabilities affecting the data. The data include confidential, proprietary, and business and personal information that we collect, process, store, and transmit as part of our business, including on behalf of third parties. We also use systems and processes designed to reduce the impact of a security incident at a third-party vendor or customer.\nAdditionally, we use processes to oversee and identif"
-      },
-      {
-        "source_file": "AMZN_10-K_2026-02-06.txt",
-        "chunk_id": "AMZN_10-K_2026-02-06_chunk_0057",
-        "distance": 0.8156148195266724,
-        "text_preview": "ta security, data localization, network security, and consumer protection apply to aspects of our operations such as the internet, e-commerce, digital content, web services, electronic devices, advertising, artificial intelligence technologies and services, satellite communications services, and healthcare. A large number of jurisdictions regulate our operations, and the extent, nature, and scope of such regulations is evolving and expanding as the scope of our businesses expand. We are regularl"
-      }
-    ]
-  },
-  {
-    "question": "What risks did Amazon mention regarding regulation?",
-    "ticker": "AMZN",
-    "expected_keywords": [
-      "regulation",
-      "legal",
-      "government",
-      "compliance"
-    ],
-    "matched_keywords": [
-      "regulation",
-      "government",
-      "compliance"
-    ],
-    "keyword_score": 0.75,
-    "answer_failed": false,
-    "retrieval_time_seconds": 0.38696908950805664,
-    "num_sources": 5,
-    "answer": "Amazon mentioned several risks regarding regulation, including:\n\n1. The evolving and expanding nature of regulations as their business scope increases, leading to uncertainty about compliance.\n2. Ongoing formal and informal reviews, investigations, and proceedings by governments and regulatory authorities concerning competition and consumer protection rules.\n3. Investigations related to the collection, use, and disclosure of data, with evolving interpretations that create uncertainty about privacy practices.\n4. Increased focus from regulators and lawmakers on controlling technology companies, which raises compliance costs and limits business operations.\n5. Potential unfavorable regulations, laws, decisions, or interpretations that could lead to substantial costs, civil and criminal liabilities, diminished demand for products and services, and increased operational costs.",
-    "sources": [
-      {
-        "source_file": "AMZN_10-K_2025-02-07.txt",
-        "chunk_id": "AMZN_10-K_2025-02-07_chunk_0056",
-        "distance": 0.6674946546554565,
-        "text_preview": " the extent, nature, and scope of such regulations is evolving and expanding as the scope of our businesses expand. We are regularly subject to formal and informal reviews, investigations, and other proceedings by governments and regulatory authorities under existing laws, regulations, or interpretations or pursuing new and novel approaches to regulate our operations. For example, we face a number of open investigations based on claims that aspects of our operations infringe competition or consu"
-      },
-      {
-        "source_file": "AMZN_10-K_2026-02-06.txt",
-        "chunk_id": "AMZN_10-K_2026-02-06_chunk_0057",
-        "distance": 0.6718337535858154,
-        "text_preview": "ta security, data localization, network security, and consumer protection apply to aspects of our operations such as the internet, e-commerce, digital content, web services, electronic devices, advertising, artificial intelligence technologies and services, satellite communications services, and healthcare. A large number of jurisdictions regulate our operations, and the extent, nature, and scope of such regulations is evolving and expanding as the scope of our businesses expand. We are regularl"
-      },
-      {
-        "source_file": "AMZN_10-K_2024-02-02.txt",
-        "chunk_id": "AMZN_10-K_2024-02-02_chunk_0056",
-        "distance": 0.732509970664978,
-        "text_preview": "en investigations based on claims that aspects of our operations infringe competition rules, including aspects of Amazon\u2019s operation of its stores including its fulfillment network, Amazon\u2019s acquisitions, and certain aspects of AWS\u2019s offering of cloud services. We strongly dispute these claims and intend to defend ourselves vigorously in these investigations. Similarly, we face investigations under a growing patchwork of laws and regulations governing the collection, use, and disclosure of data,"
-      },
-      {
-        "source_file": "AMZN_10-K_2024-02-02.txt",
-        "chunk_id": "AMZN_10-K_2024-02-02_chunk_0071",
-        "distance": 0.7570160031318665,
-        "text_preview": "n global economic conditions and customer demand and spending, inflation, interest rates, regional labor market constraints, world events, the rate of growth of the internet, online commerce, cloud services, and new and emerging technologies, the amount that Amazon.com invests in new business opportunities and the timing of those investments, the mix of products and services sold to customers, the mix of net sales derived from products as compared with services, the extent to which we owe income"
-      },
-      {
-        "source_file": "AMZN_10-K_2024-02-02.txt",
-        "chunk_id": "AMZN_10-K_2024-02-02_chunk_0055",
-        "distance": 0.7791216373443604,
-        "text_preview": "unencumbered internet access to our services or access to our facilities, the design and operation of websites, health, safety, and sanitation standards, the characteristics, legality, and quality of products and services, product labeling, the commercial operation of unmanned aircraft systems, healthcare, and other matters. It is not clear how\n14\nTable of Contents\nexisting laws governing issues such as property ownership, libel, privacy, data use, data protection, data security, data localizati"
-      }
-    ]
-  },
-  {
-    "question": "What risks did Amazon mention regarding third-party sellers?",
-    "ticker": "AMZN",
-    "expected_keywords": [
-      "third-party",
-      "sellers",
-      "marketplace",
       "services"
     ],
     "matched_keywords": [
-      "third-party",
-      "sellers"
+      "cloud",
+      "security"
+    ],
+    "keyword_score": 0.5,
+    "answer_failed": true,
+    "retrieval_time_seconds": 0.4579627513885498,
+    "num_sources": 5,
+    "answer": "The context provided discusses Oracle's cloud-related risks, particularly focusing on data privacy, cybersecurity, and competition. However, it does not include specific information about the cloud-related risks discussed by Microsoft or Amazon. Therefore, I do not know how the risks compare among Microsoft, Amazon, and Oracle.",
+    "sources": [
+      {
+        "source_file": "ORCL_10-K_2024-06-20.txt",
+        "chunk_id": "ORCL_10-K_2024-06-20_chunk_0090",
+        "distance": 0.7801951169967651,
+        "text_preview": "l concurrent acquisitions.\nData Privacy, Cybersecurity and Intellectual Property Risks\nIf our security measures for our products and services are compromised and as a result, our data, our customers\u2019 data or our IT systems are accessed improperly, made unavailable, or improperly modified, our products and services may be perceived as vulnerable, our brand and reputation could be damaged, the IT services we provide to our customers could be disrupted, and customers may stop using our products and"
+      },
+      {
+        "source_file": "ORCL_10-K_2024-06-20.txt",
+        "chunk_id": "ORCL_10-K_2024-06-20_chunk_0076",
+        "distance": 0.8026185035705566,
+        "text_preview": "cluding Microsoft Azure, Amazon Web Services and Google Cloud Platform. This multicloud strategy could lead our customers to migrate away from our cloud offerings to our competitors\u2019 products or limit their purchases of additional Oracle products, either of which could adversely affect our revenues and profitability.\nOur competitors may also adopt business practices that provide customers access to competing products and services on terms that we may not generally find acceptable, which may conv"
+      },
+      {
+        "source_file": "ORCL_10-K_2026-06-22.txt",
+        "chunk_id": "ORCL_10-K_2026-06-22_chunk_0092",
+        "distance": 0.8282536268234253,
+        "text_preview": "n, views on ESG and related matters diverge within and among different stakeholder groups, including stockholders, customers and employees, as well as government actors. Efforts to meet evolving and increasingly divergent stakeholder expectations on ESG and related matters may place a strain on our employees and systems, and if we are targeted by those who disagree with our public positions on ESG and related issues, or if we do not otherwise successfully manage ESG-related expectations across o"
+      },
+      {
+        "source_file": "ORCL_10-K_2025-06-18.txt",
+        "chunk_id": "ORCL_10-K_2025-06-18_chunk_0088",
+        "distance": 0.8524370789527893,
+        "text_preview": "ices may be perceived as vulnerable, our brand and reputation could be damaged, the IT services we provide to our customers could be disrupted, and customers may stop using our products and services, any of which could reduce our revenue and earnings, increase our expenses and expose us to legal claims and regulatory actions.\nOur products and services, including Oracle Cloud Services, store, retrieve, process and manage third-party data, such as our customers\u2019 data, as well as our own data. We b"
+      },
+      {
+        "source_file": "ORCL_10-K_2026-06-22.txt",
+        "chunk_id": "ORCL_10-K_2026-06-22_chunk_0054",
+        "distance": 0.8629045486450195,
+        "text_preview": "perating results in the future. If any of the following risks occur, our business, operating results, financial condition, and prospects could be materially and adversely affected.\nRisk Factor Summary\nBusiness and Operational Risks\n\u2022\nWe may be unsuccessful in developing and selling new products and services, integrating acquired products and services and enhancing our existing products and services.\n\u2022\nOur AI products may not operate as anticipated, which could adversely affect our reputation, re"
+      }
+    ]
+  },
+  {
+    "question": "Which company discusses cybersecurity risks most extensively: Microsoft, Amazon, or Oracle?",
+    "ticker": null,
+    "expected_keywords": [
+      "cybersecurity",
+      "security",
+      "data",
+      "threat"
+    ],
+    "matched_keywords": [
+      "cybersecurity",
+      "security",
+      "threat"
+    ],
+    "keyword_score": 0.75,
+    "answer_failed": false,
+    "retrieval_time_seconds": 1.8993830680847168,
+    "num_sources": 5,
+    "answer": "The context provided discusses cybersecurity risks most extensively in relation to Oracle. It details the company's recognition of cybersecurity threats, the potential impacts of cyberattacks, and the measures they take to manage these risks. There is no information provided about Microsoft or Amazon in the context.",
+    "sources": [
+      {
+        "source_file": "ORCL_10-K_2024-06-20.txt",
+        "chunk_id": "ORCL_10-K_2024-06-20_chunk_0130",
+        "distance": 0.7730610370635986,
+        "text_preview": "uding from material risks from cybersecurity threats, in a timely manner. As part of our information security risk management program, we perform risk assessments in which we map and prioritize information security risks identified through the processes described below. These assessments inform our information security risk management strategies and oversight processes and we view cybersecurity risks as one of the key risk categories we face.\nWe believe that Oracle is a target for computer hacke"
+      },
+      {
+        "source_file": "ORCL_10-K_2025-06-18.txt",
+        "chunk_id": "ORCL_10-K_2025-06-18_chunk_0127",
+        "distance": 0.7735869884490967,
+        "text_preview": "ud offerings, networks and systems.\nIf a large scale cyberattack or other major security incident results in unauthorized access to or modification or exfiltration of a significant amount of our customers\u2019 or suppliers\u2019 data, other external data, our own data or our IT systems, or if the services we provide to our customers are disrupted, or if our products or services are reported to have (or are perceived as having) security vulnerabilities, we could incur significant expenses and suffer subst"
+      },
+      {
+        "source_file": "ORCL_10-K_2026-06-22.txt",
+        "chunk_id": "ORCL_10-K_2026-06-22_chunk_0139",
+        "distance": 0.8127565383911133,
+        "text_preview": " product and service vulnerabilities, penetrate or bypass our security measures and gain unauthorized access to our or our customers\u2019, partners\u2019 and suppliers\u2019 software, hardware and cloud offerings, networks and systems.\nIf a large scale cyberattack or other major security incident results in unauthorized access to or modification or exfiltration of a significant amount of our customers\u2019 or suppliers\u2019 data, other external data, our own data or our IT systems, or if the services we provide to ou"
+      },
+      {
+        "source_file": "ORCL_10-K_2024-06-20.txt",
+        "chunk_id": "ORCL_10-K_2024-06-20_chunk_0090",
+        "distance": 0.8225400447845459,
+        "text_preview": "l concurrent acquisitions.\nData Privacy, Cybersecurity and Intellectual Property Risks\nIf our security measures for our products and services are compromised and as a result, our data, our customers\u2019 data or our IT systems are accessed improperly, made unavailable, or improperly modified, our products and services may be perceived as vulnerable, our brand and reputation could be damaged, the IT services we provide to our customers could be disrupted, and customers may stop using our products and"
+      },
+      {
+        "source_file": "ORCL_10-K_2026-06-22.txt",
+        "chunk_id": "ORCL_10-K_2026-06-22_chunk_0092",
+        "distance": 0.8470443487167358,
+        "text_preview": "n, views on ESG and related matters diverge within and among different stakeholder groups, including stockholders, customers and employees, as well as government actors. Efforts to meet evolving and increasingly divergent stakeholder expectations on ESG and related matters may place a strain on our employees and systems, and if we are targeted by those who disagree with our public positions on ESG and related issues, or if we do not otherwise successfully manage ESG-related expectations across o"
+      }
+    ]
+  },
+  {
+    "question": "How have Apple's supply chain risks changed from 2023 to 2025?",
+    "ticker": "AAPL",
+    "expected_keywords": [
+      "supply",
+      "supplier",
+      "shortage",
+      "manufacturing"
+    ],
+    "matched_keywords": [],
+    "keyword_score": 0.0,
+    "answer_failed": true,
+    "retrieval_time_seconds": 0.24407625198364258,
+    "num_sources": 5,
+    "answer": "I do not know.",
+    "sources": [
+      {
+        "source_file": "AAPL_10-K_2025-10-31.txt",
+        "chunk_id": "AAPL_10-K_2025-10-31_chunk_0037",
+        "distance": 0.6006090641021729,
+        "text_preview": " exist until the suppliers\u2019 yields have matured or their manufacturing capacities have increased. The Company may not be able to extend or renew agreements for the supply of components on similar terms, or at all, and may not be successful in obtaining sufficient quantities from its suppliers in a timely manner, or in identifying and obtaining sufficient quantities from an alternative source. In addition, component suppliers may fail, be subject to consolidation within a particular industry, or "
+      },
+      {
+        "source_file": "AAPL_10-K_2023-11-03.txt",
+        "chunk_id": "AAPL_10-K_2023-11-03_chunk_0032",
+        "distance": 0.6354290246963501,
+        "text_preview": " a significant concentration of this manufacturing is currently performed by a small number of outsourcing partners, often in single locations. Changes or additions to the Company\u2019s supply chain require considerable time and resources and involve significant risks and uncertainties. The Company has also outsourced much of its transportation and logistics management. While these arrangements can lower operating costs, they also reduce the Company\u2019s direct control over production and distribution."
+      },
+      {
+        "source_file": "AAPL_10-K_2024-11-01.txt",
+        "chunk_id": "AAPL_10-K_2024-11-01_chunk_0139",
+        "distance": 0.6429116725921631,
+        "text_preview": "26\n2,440\n2027\n1,156\n2028\n3,121\n2029\n633\nThereafter\n670\nTotal\n$\n11,226\nApple Inc. | 2024 Form 10-K | 45\nContingencies\nThe Company is subject to various legal proceedings and claims that have arisen in the ordinary course of business and that have not been fully resolved. The outcome of litigation is inherently uncertain. In the opinion of management, there was not at least a reasonable possibility the Company may have incurred a material loss, or a material loss greater than a recorded accrual, c"
+      },
+      {
+        "source_file": "AAPL_10-K_2023-11-03.txt",
+        "chunk_id": "AAPL_10-K_2023-11-03_chunk_0033",
+        "distance": 0.6536271572113037,
+        "text_preview": "ime to time and can materially adversely affect the Company\u2019s business, reputation, results of operations and financial condition.\nApple Inc. | 2023 Form 10-K | 7\nThe Company relies on single-source outsourcing partners in the U.S., Asia and Europe to supply and manufacture many components, and on outsourcing partners primarily located in Asia, for final assembly of substantially all of the Company\u2019s hardware products. Any failure of these partners to perform can have a negative impact on the Co"
+      },
+      {
+        "source_file": "AAPL_10-K_2025-10-31.txt",
+        "chunk_id": "AAPL_10-K_2025-10-31_chunk_0143",
+        "distance": 0.6682776212692261,
+        "text_preview": "e from only one source. When a component or product uses new technologies, initial capacity constraints may exist until the suppliers\u2019 yields have matured or their manufacturing capacities have increased. The Company has entered into agreements for the supply of many components; however, the Company may not be able to extend or renew agreements for the supply of components on similar terms, or at all, and may not be successful in obtaining sufficient quantities from its suppliers or in a timely "
+      }
+    ]
+  },
+  {
+    "question": "Which companies mention AI as both an opportunity and a risk?",
+    "ticker": null,
+    "expected_keywords": [
+      "AI",
+      "opportunity",
+      "risk",
+      "innovation"
+    ],
+    "matched_keywords": [
+      "AI",
+      "opportunity",
+      "risk"
+    ],
+    "keyword_score": 0.75,
+    "answer_failed": false,
+    "retrieval_time_seconds": 0.37915849685668945,
+    "num_sources": 5,
+    "answer": "The companies that mention AI as both an opportunity and a risk are Oracle (ORCL), Microsoft (MSFT), Google (GOOGL), NVIDIA (NVDA), and Salesforce (CRM).",
+    "sources": [
+      {
+        "source_file": "ORCL_10-K_2026-06-22.txt",
+        "chunk_id": "ORCL_10-K_2026-06-22_chunk_0062",
+        "distance": 0.7150712013244629,
+        "text_preview": "ld adversely affect our reputation, revenues and profitability.\nMachine learning and AI, including generative AI, agentic AI and LLMs, are increasingly driving innovations in technology, and AI technology and services are highly competitive and rapidly evolving. We are building AI into many of our product offerings and we are also making AI available for our customers to use in solutions that they build. We have made significant investments in AI initiatives, including investments in infrastruct"
+      },
+      {
+        "source_file": "MSFT_10-K_2023-07-27.txt",
+        "chunk_id": "MSFT_10-K_2023-07-27_chunk_0094",
+        "distance": 0.7160347700119019,
+        "text_preview": "s, and we are also making AI available for our customers to use in solutions that they build. This AI may be developed by Microsoft or others, including our strategic partner, OpenAI. We expect these elements of our business to grow. We envision a future in which AI operating in our devices, applications, and the cloud helps our customers be more productive in their work and personal lives. As with many innovations, AI presents risks and challenges that could affect its adoption, and therefore o"
+      },
+      {
+        "source_file": "GOOGL_10-K_2026-02-05.txt",
+        "chunk_id": "GOOGL_10-K_2026-02-05_chunk_0054",
+        "distance": 0.7424999475479126,
+        "text_preview": "&E), which increases the volatility of our OI&E. The unrealized gains and losses or impairments we record from fair value remeasurements in any particular period may differ significantly from the gains and losses we ultimately realize on such investments. Changes in fair value on SBC awards are recognized primarily through operating expenses.\nRisks Related to our Industry\nIssues in the development and use of AI may result in reputational harm and increased liability exposure.\nOur evolving AI-ena"
+      },
+      {
+        "source_file": "NVDA_10-K_2025-02-26.txt",
+        "chunk_id": "NVDA_10-K_2025-02-26_chunk_0130",
+        "distance": 0.7471765279769897,
+        "text_preview": ", and we also offer stand-alone AI applications. AI poses emerging legal, social, and ethical issues and presents risks and challenges that could affect its adoption, and therefore our business. If we enable or offer solutions that draw controversy due to their perceived or actual impact on society, such as AI solutions that have unintended consequences, infringe copyright or rights of publicity, or are controversial because of their impact on human rights, privacy, employment or other social, e"
+      },
+      {
+        "source_file": "CRM_10-K_2025-03-05.txt",
+        "chunk_id": "CRM_10-K_2025-03-05_chunk_0089",
+        "distance": 0.7495676279067993,
+        "text_preview": "which provides information regarding our customers\u2019 customers, present emerging ethical issues. If we enable or offer solutions that draw controversy due to their perceived or actual impact on human rights, privacy, employment, or in other social contexts, we may experience new or enhanced governmental or regulatory scrutiny, brand or reputational harm, competitive harm or legal liability, especially as geopolitical turmoil creates increasingly volatile political and market conditions. Inadequat"
+      }
+    ]
+  },
+  {
+    "question": "What are the top three recurring themes across all technology companies in the corpus?",
+    "ticker": null,
+    "expected_keywords": [
+      "competition",
+      "regulation",
+      "cybersecurity",
+      "AI"
+    ],
+    "matched_keywords": [
+      "competition",
+      "AI"
     ],
     "keyword_score": 0.5,
     "answer_failed": false,
-    "retrieval_time_seconds": 0.3524801731109619,
+    "retrieval_time_seconds": 0.381303071975708,
     "num_sources": 5,
-    "answer": "Amazon mentioned several risks regarding third-party sellers, including:\n\n1. The potential for sellers to collect payments fraudulently or otherwise when buyers do not receive the products they ordered or when the products received are materially different from the sellers\u2019 descriptions.\n2. The risk of sellers selling unlawful, counterfeit, pirated, or stolen goods, or violating proprietary rights and other policies.\n3. The possibility that policies and processes designed to prevent these issues may be circumvented or fail to operate sufficiently, which could harm Amazon's business or damage its reputation.\n4. The risk of facing civil or criminal liability for unlawful activities conducted by sellers.\n5. The financial impact of the A-to-z Guarantee program, which may require Amazon to reimburse customers for payments, increasing costs as third-party seller sales grow.",
+    "answer": "The top three recurring themes across all technology companies in the corpus are:\n\n1. **Security and Privacy**: There is a strong emphasis on prioritizing security and privacy in products and services, with companies investing in integrated security features and responsible data practices.\n\n2. **Continuous Innovation**: Companies focus on continuous innovation to improve existing products and develop new ones, often leveraging emerging technologies like AI and other frontier technologies.\n\n3. **Competition and Market Dynamics**: There is a recognition of intense competition within the technology sector, with companies facing challenges from competitors who imitate product features and aggressively cut prices.",
     "sources": [
       {
-        "source_file": "AMZN_10-K_2025-02-07.txt",
-        "chunk_id": "AMZN_10-K_2025-02-07_chunk_0027",
-        "distance": 0.7587500214576721,
-        "text_preview": "ently unsettled. In addition, governmental agencies have in the past and could in the future require changes in the way this business is conducted. Under our seller programs, we maintain policies and processes designed to prevent sellers from collecting payments, fraudulently or otherwise, when buyers never receive the products they ordered or when the products received are materially different from the sellers\u2019 descriptions, and to prevent sellers in our stores or through other stores from sell"
+        "source_file": "MSFT_10-K_2025-07-30.txt",
+        "chunk_id": "MSFT_10-K_2025-07-30_chunk_0008",
+        "distance": 0.9352413415908813,
+        "text_preview": "ges the very core of products and services.\n3\nPART I\nItem 1\nThe Microsoft Cloud provides integration across the technology stack while offering openness, improving time to value, reducing costs, and increasing agility. Our cloud business benefits from three economies of scale: datacenters that deploy computational resources at significantly lower cost per unit than smaller ones; datacenters that coordinate and aggregate diverse customer, geographic, and application demand patterns, improving the"
       },
       {
-        "source_file": "AMZN_10-K_2024-02-02.txt",
-        "chunk_id": "AMZN_10-K_2024-02-02_chunk_0027",
-        "distance": 0.7926315069198608,
-        "text_preview": " in the past and could in the future require changes in the way this business is conducted. Under our seller programs, we maintain policies and processes designed to prevent sellers from collecting payments, fraudulently or otherwise, when buyers never receive the products they ordered or when the products received are materially different from the sellers\u2019 descriptions, and to prevent sellers in our stores or through other stores from selling unlawful, counterfeit, pirated, or stolen goods, sel"
+        "source_file": "META_10-K_2025-01-30.txt",
+        "chunk_id": "META_10-K_2025-01-30_chunk_0023",
+        "distance": 0.9777573347091675,
+        "text_preview": "in developers who build compelling applications that integrate with our products. We also compete with companies that develop and deliver consumer hardware and augmented, mixed, and virtual reality products and services. We also expect to face additional competition as we introduce or acquire new products, as our existing products evolve, or as other companies introduce new products and services, including as part of efforts to innovate through the development and application of AI and other new"
       },
       {
-        "source_file": "AMZN_10-K_2024-02-02.txt",
-        "chunk_id": "AMZN_10-K_2024-02-02_chunk_0071",
-        "distance": 0.8263720273971558,
-        "text_preview": "n global economic conditions and customer demand and spending, inflation, interest rates, regional labor market constraints, world events, the rate of growth of the internet, online commerce, cloud services, and new and emerging technologies, the amount that Amazon.com invests in new business opportunities and the timing of those investments, the mix of products and services sold to customers, the mix of net sales derived from products as compared with services, the extent to which we owe income"
+        "source_file": "AAPL_10-K_2025-10-31.txt",
+        "chunk_id": "AAPL_10-K_2025-10-31_chunk_0012",
+        "distance": 0.9787775278091431,
+        "text_preview": "ct and service features (including security features), relative price and performance, product and service quality and reliability, design and technology innovation, a strong third-party software and accessories ecosystem, marketing and distribution capability, service and support, corporate reputation, and the ability to effectively protect and enforce the Company\u2019s intellectual property rights.\nThe Company is focused on expanding its market opportunities related to smartphones, personal comput"
       },
       {
-        "source_file": "AMZN_10-K_2026-02-06.txt",
-        "chunk_id": "AMZN_10-K_2026-02-06_chunk_0024",
-        "distance": 0.8416685461997986,
-        "text_preview": " to enable them to sell online and deliver to customers, and we hold an indirect minority interest in an entity that is a third-party seller on the www.amazon.in marketplace. Although we believe these structures and activities comply with existing laws, they involve unique risks, and the PRC and India may from time to time consider and implement additional changes in their regulatory, licensing, or other requirements that could impact these structures and activities. There are substantial uncert"
+        "source_file": "MSFT_10-K_2023-07-27.txt",
+        "chunk_id": "MSFT_10-K_2023-07-27_chunk_0050",
+        "distance": 0.9915691614151001,
+        "text_preview": "ices\n\u2013 focuses on delivering high value end-user experiences across our products, services, and devices, including Microsoft 365, Windows, Microsoft Teams, Search (including Microsoft Edge and Bing Chat) and other advertising-based services, and the Surface line of devices.\n\u2022\nMicrosoft Security\n\u2013 focuses on delivering a comprehensive portfolio of services that protect our customers\u2019 digital infrastructure through cloud platform and application security, data protection and governance, identity a"
       },
       {
-        "source_file": "AMZN_10-K_2026-02-06.txt",
-        "chunk_id": "AMZN_10-K_2026-02-06_chunk_0073",
-        "distance": 0.8572285771369934,
-        "text_preview": "ing technologies, the amount that Amazon.com invests in new business opportunities and the timing of those investments, the mix of products and services sold to customers, the mix of net sales derived from products as compared with services, the extent to which we owe income or other taxes, competition, management of growth, potential fluctuations in operating results, international growth and expansion, the outcomes of claims, litigation, government investigations, and other proceedings, fulfil"
+        "source_file": "GOOGL_10-K_2024-01-31.txt",
+        "chunk_id": "GOOGL_10-K_2024-01-31_chunk_0019",
+        "distance": 0.9931894540786743,
+        "text_preview": "ting systems with new AI-forward user experiences.\nMoonshots\nMany companies get comfortable doing what they have always done, making only incremental changes. This incrementalism leads to irrelevance over time, especially in technology, where change tends to be revolutionary, not evolutionary. People thought we were crazy when we acquired YouTube and Android and when we launched Chrome, but those efforts have matured into major platforms for digital video and mobile devices and a safer, popular "
       }
     ]
   }

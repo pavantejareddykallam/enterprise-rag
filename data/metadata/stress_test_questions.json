@@ -1,0 +1,59 @@
+[
+  {
+    "question": "Compare AI-related risks discussed by Microsoft, Meta, and NVIDIA.",
+    "ticker": null,
+    "tickers": ["MSFT", "META", "NVDA"],
+    "expected_keywords": ["AI", "risk", "artificial intelligence", "competition"]
+  },
+  {
+    "question": "How have NVIDIA's AI-related opportunities and risks changed between 2024 and 2026 filings?",
+    "ticker": "NVDA",
+    "expected_keywords": ["AI", "opportunities", "risks", "2024", "2026"]
+  },
+  {
+    "question": "What common risks are mentioned across Apple, Microsoft, Meta, Amazon, and NVIDIA?",
+    "ticker": null,
+    "tickers": ["AAPL", "MSFT", "META", "AMZN", "NVDA"],
+    "expected_keywords": ["cybersecurity", "competition", "regulation", "supply chain"]
+  },
+  {
+    "question": "What risks did Tesla mention regarding cryptocurrency mining?",
+    "ticker": "TSLA",
+    "expected_keywords": ["I do not know"]
+  },
+  {
+    "question": "Which company appears most dependent on a small number of customers?",
+    "ticker": null,
+    "tickers": ["AAPL", "MSFT", "META", "AMZN", "NVDA", "GOOGL", "TSLA", "NFLX", "CRM", "ORCL"],
+    "expected_keywords": ["customer", "revenue", "concentration", "dependence"]
+  },
+  {
+    "question": "Compare cloud-related risks discussed by Microsoft, Amazon, and Oracle.",
+    "ticker": null,
+    "tickers": ["MSFT", "AMZN", "ORCL"],
+    "expected_keywords": ["cloud", "infrastructure", "security", "services"]
+  },
+  {
+    "question": "Which company discusses cybersecurity risks most extensively: Microsoft, Amazon, or Oracle?",
+    "ticker": null,
+    "tickers": ["MSFT", "AMZN", "ORCL"],
+    "expected_keywords": ["cybersecurity", "security", "data", "threat"]
+  },
+  {
+    "question": "How have Apple's supply chain risks changed from 2023 to 2025?",
+    "ticker": "AAPL",
+    "expected_keywords": ["supply", "supplier", "shortage", "manufacturing"]
+  },
+  {
+    "question": "Which companies mention AI as both an opportunity and a risk?",
+    "ticker": null,
+    "tickers": ["MSFT", "META", "NVDA", "GOOGL", "CRM", "ORCL"],
+    "expected_keywords": ["AI", "opportunity", "risk", "innovation"]
+  },
+  {
+    "question": "What are the top three recurring themes across all technology companies in the corpus?",
+    "ticker": null,
+    "tickers": ["AAPL", "MSFT", "META", "AMZN", "NVDA", "GOOGL", "TSLA", "NFLX", "CRM", "ORCL"],
+    "expected_keywords": ["competition", "regulation", "cybersecurity", "AI"]
+  }
+]
