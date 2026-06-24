@@ -27,6 +27,41 @@ client = OpenAI(api_key=api_key)
 EMBEDDING_MODEL = "text-embedding-3-small"
 CHAT_MODEL = "gpt-4o-mini"
 
+COMPANY_MAP = {
+    "apple": "AAPL",
+    "microsoft": "MSFT",
+    "meta": "META",
+    "facebook": "META",
+    "nvidia": "NVDA",
+    "amazon": "AMZN",
+    "google": "GOOGL",
+    "alphabet": "GOOGL",
+    "tesla": "TSLA",
+    "netflix": "NFLX",
+    "salesforce": "CRM",
+    "oracle": "ORCL",
+}
+
+
+CITATION_INSTRUCTIONS = """
+When making a claim, cite the source inline using this exact format:
+[source_file | chunk_id]
+
+Example:
+Apple depends on component suppliers [AAPL_10-K_2025-10-31.txt | AAPL_10-K_2025-10-31_chunk_0037].
+"""
+
+
+def extract_tickers_from_question(question: str) -> list[str]:
+    question_lower = question.lower()
+    tickers = []
+
+    for company, ticker in COMPANY_MAP.items():
+        if company in question_lower and ticker not in tickers:
+            tickers.append(ticker)
+
+    return tickers
+
 
 def get_embedding(text: str):
     response = client.embeddings.create(
@@ -35,6 +70,7 @@ def get_embedding(text: str):
     )
 
     return np.array([response.data[0].embedding], dtype="float32")
+
 
 def expand_query(query: str) -> str:
     query_lower = query.lower()
@@ -63,6 +99,7 @@ def expand_query(query: str) -> str:
             "alternative source",
             "capacity constraints",
         ])
+
     if "competition" in query_lower or "competitors" in query_lower or "compete" in query_lower:
         expansion_terms.extend([
             "intensely competitive",
@@ -74,11 +111,13 @@ def expand_query(query: str) -> str:
             "technological advances",
             "product performance",
             "pricing pressure",
-    ])
+        ])
+
     if not expansion_terms:
         return query
 
     return query + " " + " ".join(expansion_terms)
+
 
 def retrieve_chunks(query: str, top_k: int = 5, ticker_filter: str | None = None):
     index = faiss.read_index(str(INDEX_PATH))
@@ -114,6 +153,7 @@ def retrieve_chunks(query: str, top_k: int = 5, ticker_filter: str | None = None
             break
 
     return results
+
 
 def retrieve_chunks_hybrid(
     query: str,
@@ -155,39 +195,6 @@ def retrieve_chunks_hybrid(
 
     return reranked_results[:top_k]
 
-def generate_answer(query: str, chunks: list[dict]):
-    context = "\n\n---\n\n".join(
-        f"Source: {chunk['source_file']} | Chunk: {chunk['chunk_id']}\n{chunk['text']}"
-        for chunk in chunks
-    )
-
-    prompt = f"""
-Answer the user's question using only the context below.
-If the answer is not in the context, say you do not know.
-
-Question:
-{query}
-
-Context:
-{context}
-"""
-
-    response = client.chat.completions.create(
-        model=CHAT_MODEL,
-        messages=[
-            {
-                "role": "system",
-                "content": "You answer questions about SEC filings using retrieved context.",
-            },
-            {
-                "role": "user",
-                "content": prompt,
-            },
-        ],
-        temperature=0,
-    )
-
-    return response.choices[0].message.content
 
 def retrieve_chunks_for_multiple_tickers(
     query: str,
@@ -207,21 +214,18 @@ def retrieve_chunks_for_multiple_tickers(
 
     return all_results
 
-def generate_comparison_answer(query: str, chunks: list[dict]):
+
+def generate_answer(query: str, chunks: list[dict]):
     context = "\n\n---\n\n".join(
-        f"Company/File: {chunk['source_file']} | Chunk: {chunk['chunk_id']}\n{chunk['text']}"
+        f"Source: {chunk['source_file']} | Chunk: {chunk['chunk_id']}\n{chunk['text']}"
         for chunk in chunks
     )
 
     prompt = f"""
-You are a financial document assistant.
+Answer the user's question using only the context below.
+If the answer is not in the context, say you do not know.
 
-The user is asking a comparison question across multiple companies or filings.
-
-Use only the context below.
-Compare the companies clearly.
-If one company has no relevant context, say that clearly.
-Do not invent information.
+{CITATION_INSTRUCTIONS}
 
 Question:
 {query}
@@ -235,7 +239,7 @@ Context:
         messages=[
             {
                 "role": "system",
-                "content": "You compare SEC filing information across companies using retrieved context.",
+                "content": "You answer questions about SEC filings using retrieved context and cite sources inline.",
             },
             {
                 "role": "user",
@@ -247,9 +251,54 @@ Context:
 
     return response.choices[0].message.content
 
+
+def generate_comparison_answer(query: str, chunks: list[dict]):
+    context = "\n\n---\n\n".join(
+        f"Source: {chunk['source_file']} | Chunk: {chunk['chunk_id']}\n{chunk['text']}"
+        for chunk in chunks
+    )
+
+    prompt = f"""
+You are a financial document assistant.
+
+The user is asking a comparison question across multiple companies or filings.
+
+Use only the context below.
+Compare the companies clearly.
+If one company has no relevant context, say that clearly.
+Do not invent information.
+
+When comparing companies or filings, cite each key claim inline using:
+[source_file | chunk_id]
+
+Question:
+{query}
+
+Context:
+{context}
+"""
+
+    response = client.chat.completions.create(
+        model=CHAT_MODEL,
+        messages=[
+            {
+                "role": "system",
+                "content": "You compare SEC filing information across companies using retrieved context and cite sources inline.",
+            },
+            {
+                "role": "user",
+                "content": prompt,
+            },
+        ],
+        temperature=0,
+    )
+
+    return response.choices[0].message.content
+
+
 def generate_trend_answer(query: str, chunks: list[dict]):
     context = "\n\n---\n\n".join(
-        f"File: {chunk['source_file']} | Chunk: {chunk['chunk_id']}\n{chunk['text']}"
+        f"Source: {chunk['source_file']} | Chunk: {chunk['chunk_id']}\n{chunk['text']}"
         for chunk in chunks
     )
 
@@ -264,6 +313,9 @@ If the context contains relevant evidence but does not support a clear change, s
 Do not say "I do not know" if relevant evidence is present.
 Do not invent information outside the context.
 
+When comparing years or filings, cite each key claim inline using:
+[source_file | chunk_id]
+
 Question:
 {query}
 
@@ -276,7 +328,7 @@ Context:
         messages=[
             {
                 "role": "system",
-                "content": "You compare SEC filing information across years using retrieved context.",
+                "content": "You compare SEC filing information across years using retrieved context and cite sources inline.",
             },
             {
                 "role": "user",
