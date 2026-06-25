@@ -23,3 +23,17 @@ Thumbs.db
 
 # Processed Data
 data/processed/
+
+.env
+frontend/.env
+.venv/
+node_modules/
+frontend/node_modules/
+
+data/raw/
+data/processed/
+data/embeddings/
+data/vector_store/
+
+__pycache__/
+*.pyc
